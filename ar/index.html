@@ -9,21 +9,21 @@
 <meta property="og:description" content="اكتب اسمك وشاهده يتحول إلى اللغة الأخرى حرفًا بحرف.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://saqzel-ai.github.io/ar/">
-<meta property="og:image" content="https://saqzel-ai.github.io/assets/share.png?v=6">
+<meta property="og:image" content="https://saqzel-ai.github.io/assets/share.png?v=11">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#050f18">
-<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon.png?v=6">
-<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon.png?v=11">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=11">
 <link rel="alternate" hreflang="en" href="../index.html">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/kufam-arabic-wght-normal.woff2">
-<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/site.css?v=11">
 </head>
 <body>
 <header class="bar"><div class="wrap">
- <a class="wordmark" href="#top" dir="ltr"><span><img src="../assets/ip-agent-logo.png" width="299" height="332" alt=""></span>Saqzel</a>
+ <a class="wordmark" href="#top" dir="ltr"><img src="../assets/logo-light.png" width="299" height="332" alt="">Saqzel</a>
  <nav aria-label="أقسام الموقع">
-  <a href="#ip-agent">IP Agent</a>
   <a href="#watch">Publication Watch</a>
+  <a href="#ip-agent">IP Agent</a>
   <a href="#services">الخدمات</a>
   <a class="tongue" href="../index.html" lang="en" dir="ltr">English</a>
  </nav>
@@ -35,6 +35,7 @@
   <div class="words">
    <h1>ذكاء اصطناعي يفهم شغلك بالعربية والإنجليزية</h1>
    <p>Saqzel شركة من مصر تبني أنظمة وخدمات ذكاء اصطناعي للشركات.</p>
+   <a class="pill go" href="#watch">شاهد Publication Watch يعمل</a>
    <button class="still" id="still" type="button" aria-pressed="false">أوقف الحركة</button>
   </div>
   <div id="area"></div>
@@ -42,6 +43,26 @@
 </div>
 
 <main>
+<section class="watch" id="watch"><div class="wrap">
+ <div class="lead">
+  <h2>Publication Watch يقرأ النشرة قبل أن تفوتك علامة</h2>
+  <p>برنامج المراقبة بجانب IP Agent. يقارن كل علامة منشورة بعلامات عملائك: الاسم والنطق والمعنى والشعار. اختر علامة وشاهده يعمل.</p>
+  <p class="why">الإمارات تنشر العلامات كل يوم عمل منذ 7 ديسمبر 2026، ومدة الاعتراض ما زالت 30 يومًا.</p>
+ </div>
+ <div class="desk">
+  <div class="ours"><h3>علامة عميلك</h3><div id="marks" role="group" aria-label="اختر علامة"></div>
+   <p id="tally" aria-live="polite"></p></div>
+  <div class="gazette" id="gazette"><div class="head"><b>نشرة العلامات، عدد تجريبي</b><span>30 علامة</span></div><ul id="notices"></ul><i class="beam" aria-hidden="true"></i></div>
+ </div>
+ <p class="small">الأسماء غير حقيقية. الدرجات والقرارات حسبها محرك Publication Watch نفسه.</p>
+ <div class="facts">
+  <div><h3>يقرأ الكلام داخل الصورة</h3><p>في اختبارنا على نشرة قطر B-348، ربط 299 صورة بإعلاناتها، وقرأ كلمات في 276 منها.</p></div>
+  <div><h3>يلاحظ الشعارات المتشابهة</h3><p>حتى لو كان الشعار معكوسًا أو بالأبيض والأسود. أما تشابه الفكرة، فيتركه لك.</p></div>
+  <div><h3>يتعلم من قراراتك</h3><p>كل نتيجة تقبلها أو ترفضها تدرّبه على طريقة مكتبك، على جهازك أنت.</p></div>
+ </div>
+ <p class="status">Publication Watch قيد التطوير الآن، ونعرض عليك النسخة الحالية عند الطلب. <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20Publication%20Watch">اطلب عرضًا</a></p>
+</div></section>
+
 <section class="names" id="names"><div class="stage">
  <canvas id="field2" aria-hidden="true"></canvas>
  <div class="wrap">
@@ -72,26 +93,16 @@
    <p class="small">بالمدد المضبوطة في IP Agent. راجع الموعد مع الجهة الرسمية قبل أن تعتمد عليه.</p></form>
   <dl><div><dt>صفحة واحدة لكل عميل</dt><dd>علاماته في كل الدول ومواعيده ومدفوعاته، وتقرير Word ترسله له.</dd></div><div><dt>عشر قوائم للمواعيد</dt><dd>التجديد والرسوم والردود والتظلمات، وتظهر في تقويم Outlook أو الهاتف.</dd></div><div><dt>شهادات وخطابات</dt><dd>يربط الشهادات الإماراتية بعلاماتها ويجهز ترجمتها، ومعه ثمانية خطابات Word.</dd></div><div><dt>على سيرفر مكتبك</dt><dd>جهاز واحد في المكتب وباقي الأجهزة من المتصفح، ونسخة احتياطية كل يوم.</dd></div></dl>
  </div>
+ <details class="more"><summary>تفاصيل أكثر عن IP Agent</summary><ul><li><b>البحث</b> بالاسم العربي أو الإنجليزي أو الرقم أو الحالة أو الفئة أو الدولة، والنتائج في Excel أو PDF.</li><li><b>مدد الرد</b> تُحسب حسب الدولة: 30 يومًا في الإمارات، و90 في الأردن، و60 في باقي الدول.</li><li><b>التجديد</b> يبدأ التنبيه قبل الانتهاء بستة أشهر.</li><li><b>علامات كثيرة مرة واحدة</b> أضف إجراءً واحدًا لها كلها، وراجعه قبل الحفظ، وتراجع عنه بعده.</li><li><b>بياناتك الحالية</b> تنتقل من Excel، ويجد البرنامج الأرقام المكررة والتواريخ الناقصة.</li><li><b>الحماية</b> صلاحيات لكل مستخدم، وفحص الملفات من الفيروسات، ونسخة مشفرة خارج السيرفر.</li></ul></details>
  <figure class="film"><video controls muted playsinline preload="none" width="1280" height="720" poster="../assets/film-ar.webp" src="../assets/film-ar.mp4"></video><button class="pill" id="sound" type="button" aria-pressed="false">شغّل الصوت</button><figcaption>من فيديو IP Agent الإعلاني</figcaption></figure>
 </div></section>
 
-<section class="watch" id="watch"><div class="wrap">
- <div class="lead">
-  <h2>Publication Watch يقرأ النشرة قبل أن تفوتك علامة</h2>
-  <p>برنامج المراقبة بجانب IP Agent. يقارن كل علامة منشورة بعلامات عملائك: الاسم والنطق والمعنى والشعار. اختر علامة وشاهده يعمل.</p>
- </div>
- <div class="desk">
-  <div class="ours"><h3>علامة عميلك</h3><div id="marks" role="group" aria-label="اختر علامة"></div>
-   <p id="tally" aria-live="polite"></p></div>
-  <div class="gazette" id="gazette"><div class="head"><b>نشرة العلامات، عدد تجريبي</b><span>30 علامة</span></div><ul id="notices"></ul><i class="beam" aria-hidden="true"></i></div>
- </div>
- <p class="small">الأسماء غير حقيقية. الدرجات والقرارات حسبها محرك Publication Watch نفسه.</p>
- <div class="facts">
-  <div><h3>يقرأ الكلام داخل الصورة</h3><p>في اختبارنا على نشرة قطر B-348، ربط 299 صورة بإعلاناتها، وقرأ كلمات في 276 منها.</p></div>
-  <div><h3>يلاحظ الشعارات المتشابهة</h3><p>حتى لو كان الشعار معكوسًا أو بالأبيض والأسود. أما تشابه الفكرة، فيتركه لك.</p></div>
-  <div><h3>يتعلم من قراراتك</h3><p>كل نتيجة تقبلها أو ترفضها تدرّبه على طريقة مكتبك، على جهازك أنت.</p></div>
- </div>
- <p class="status">Publication Watch قيد التطوير الآن، ونعرض عليك النسخة الحالية عند الطلب. <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20Publication%20Watch">اطلب عرضًا</a></p>
+<section class="price" id="price"><div class="wrap">
+ <div><h2>اشتراك سنوي في IP Agent</h2>
+  <p>السعر حسب عدد العلامات في مكتبك. الاشتراك في IP Agent كما يعمل اليوم، أما Publication Watch فما زال قيد التطوير.</p>
+  <a class="pill" href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20IP%20Agent%20%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A">اسأل عن الاشتراك</a></div>
+ <div><ul><li><span>حتى 500 علامة</span><b dir="ltr">$500</b></li><li><span>حتى 1,000 علامة</span><b dir="ltr">$1,000</b></li><li><span>حتى 2,000 علامة</span><b dir="ltr">$1,500</b></li></ul><p class="small">بالدولار الأمريكي في السنة.</p>
+  <p class="own">عندك أكثر من 2,000 علامة، أو تريد امتلاك البرنامج نفسه؟ <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20IP%20Agent">تواصل معنا</a></p></div>
 </div></section>
 
 <section class="services" id="services"><div class="wrap">
@@ -118,6 +129,7 @@
  <li><h3>نجرّب على عينة</h3><p>جزء صغير من شغلك، لترى النتيجة قبل أن نبني النظام كله.</p></li>
  <li><h3>نبني ونسلّم</h3><p>برنامج يشتغل عندك، ونعلّم فريقك كيف يستخدمه.</p></li></ol>
 </div></section>
+<section class="faq" id="faq"><div class="wrap"><h2>أسئلة شائعة</h2><div><details><summary>أين تبقى بيانات مكتبنا؟</summary><p>على جهاز واحد في مكتبك، وباقي الأجهزة تفتح IP Agent من المتصفح.</p></details><details><summary>هل ننقل سجلاتنا من Excel؟</summary><p>نعم، السجلات والشعارات. وتستطيع إخراجها إلى Excel متى أردت.</p></details><details><summary>هل يعمل بالعربية والإنجليزية؟</summary><p>نعم. الواجهة باللغتين، والعلامة تُحفظ باسمها العربي والإنجليزي ويجدها البحث بأيهما.</p></details><details><summary>كيف تُحسب مواعيد الاعتراض؟</summary><p>30 يومًا في الإمارات، و3 أشهر في الأردن، و60 يومًا في السعودية وقطر والكويت وعُمان والبحرين ومصر. راجع الموعد دائمًا مع الجهة الرسمية.</p></details><details><summary>ماذا لو تعطل جهاز السيرفر؟</summary><p>يأخذ البرنامج نسخة احتياطية كل يوم، ويمكنه حفظ نسخة مشفرة خارج الجهاز وتجربة استرجاعها كل شهر.</p></details><details><summary>هل Publication Watch جاهز؟</summary><p>ما زال قيد التطوير، ونعرض عليك النسخة الحالية عند الطلب.</p></details></div></div></section>
 </main>
 
 <div class="contact" id="contact">
@@ -129,7 +141,7 @@
  </div>
  <footer class="wrap"><span dir="ltr">© 2026 Saqzel</span><a href="../index.html" lang="en" dir="ltr">Read this site in English</a></footer>
 </div>
-<script src="../assets/letters.js?v=6"></script>
-<script src="../assets/site.js?v=6"></script>
+<script src="../assets/letters.js?v=11"></script>
+<script src="../assets/site.js?v=11"></script>
 </body>
 </html>
