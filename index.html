@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saqzel: AI that understands Arabic and English</title>
+<meta name="description" content="Saqzel builds AI systems and services for companies: IP Agent for running IP firms, Publication Watch for trademark gazettes, and other AI services.">
+<meta property="og:title" content="Saqzel: AI that understands Arabic and English">
+<meta property="og:description" content="Type your name and watch it change alphabet, letter by letter.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saqzel-ai.github.io/">
+<meta property="og:image" content="https://saqzel-ai.github.io/assets/share.png?v=6">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050f18">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon.png?v=6">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="ar" href="ar/index.html">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/kufam-arabic-wght-normal.woff2">
+<link rel="stylesheet" href="assets/site.css?v=6">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+ <a class="wordmark" href="#top" dir="ltr"><span><img src="assets/ip-agent-logo.png" width="299" height="332" alt=""></span>Saqzel</a>
+ <nav aria-label="Site sections">
+  <a href="#ip-agent">IP Agent</a>
+  <a href="#watch">Publication Watch</a>
+  <a href="#services">Services</a>
+  <a class="tongue" href="ar/index.html" lang="ar" dir="rtl">العربية</a>
+ </nav>
+ <a class="pill" href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20">WhatsApp us</a>
+</div></header>
+<div class="hero" id="top">
+ <canvas id="field" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="words">
+   <h1>AI that understands your work, in Arabic and English</h1>
+   <p>Saqzel is a company from Egypt that builds AI systems and services for businesses.</p>
+   <button class="still" id="still" type="button" aria-pressed="false">Pause motion</button>
+  </div>
+  <div id="area"></div>
+ </div>
+</div>
+
+<main>
+<section class="names" id="names"><div class="stage">
+ <canvas id="field2" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <h2 id="scene" aria-live="polite">One name, letter for letter, in two alphabets</h2>
+  <div id="area2"></div>
+  <form id="try" novalidate>
+   <label for="name">Try it on your own name or your company’s</label>
+   <div><input id="name" name="name" maxlength="16" autocomplete="off" spellcheck="false" placeholder="Type a name"><button class="pill">Turn it</button></div>
+   <p id="hint">In English or Arabic. The spelling is approximate, and the name never leaves your device.</p>
+  </form>
+ </div>
+</div></section>
+
+<section class="agent" id="ip-agent"><div class="wrap">
+ <div class="lead">
+  <h2>IP Agent runs the whole office</h2><p>A trademark management system: clients, filings, renewals, oppositions and payments, in Arabic and English.</p></div>
+ <div class="screens">
+  <img class="s1" src="assets/client-en.webp" width="1400" height="465" loading="lazy" alt="A client page in IP Agent with a table of marks">
+  <img class="s2" src="assets/alerts-en.webp" width="1400" height="373" loading="lazy" alt="Ten deadline lists in IP Agent">
+ </div>
+ <p class="small">Screens from the program itself, with sample data.</p>
+ <div class="split">
+  <form class="calc" id="calc"><h3>Find the last day to oppose</h3>
+   <label for="land">Gazette country</label>
+   <select id="land"><option value="60">Egypt</option><option value="30">United Arab Emirates</option><option value="60">Saudi Arabia</option><option value="60">Qatar</option><option value="60">Kuwait</option><option value="60">Oman</option><option value="60">Bahrain</option><option value="3m">Jordan</option></select>
+   <label for="day">Publication date</label><input id="day" type="date">
+   <output id="due" for="land day"></output><i class="left" aria-hidden="true"><b></b></i>
+   <p class="small">Uses the periods set in IP Agent. Confirm the date with the office before you rely on it.</p></form>
+  <dl><div><dt>One page for each client</dt><dd>Marks in every country, deadlines and payments, and a Word report to send.</dd></div><div><dt>Ten deadline lists</dt><dd>Renewals, fees, replies and appeals, also in Outlook or a phone calendar.</dd></div><div><dt>Certificates and letters</dt><dd>It files UAE certificates, prepares their translation, and fills eight Word letters.</dd></div><div><dt>On your office server</dt><dd>One computer in the office, the rest in a browser, and a backup every day.</dd></div></dl>
+ </div>
+ <figure class="film"><video controls muted playsinline preload="none" width="1280" height="720" poster="assets/film-en.webp" src="assets/film-en.mp4"></video><button class="pill" id="sound" type="button" aria-pressed="false">Turn sound on</button><figcaption>From the IP Agent promo video</figcaption></figure>
+</div></section>
+
+<section class="watch" id="watch"><div class="wrap">
+ <div class="lead">
+  <h2>Publication Watch reads the gazette before a mark slips past you</h2>
+  <p>The watching program beside IP Agent. It compares every published mark with your clients’ marks: the name, the sound, the meaning and the logo. Pick a mark and watch it work.</p>
+ </div>
+ <div class="desk">
+  <div class="ours"><h3>Your client’s mark</h3><div id="marks" role="group" aria-label="Pick a mark"></div>
+   <p id="tally" aria-live="polite"></p></div>
+  <div class="gazette" id="gazette"><div class="head"><b>Trademark gazette, sample issue</b><span>30 marks</span></div><ul id="notices"></ul><i class="beam" aria-hidden="true"></i></div>
+ </div>
+ <p class="small">The names are invented. The scores and decisions were calculated by the Publication Watch engine itself.</p>
+ <div class="facts">
+  <div><h3>It reads the words inside a picture</h3><p>In our test on Qatar gazette B-348 it tied all 299 pictures to their notices and read words in 276 of them.</p></div>
+  <div><h3>It notices look-alike logos</h3><p>Even when a logo is mirrored or in black and white. A similar idea drawn differently is left to you.</p></div>
+  <div><h3>It learns from your decisions</h3><p>Each result you accept or dismiss trains it on how your firm works, on your own computer.</p></div>
+ </div>
+ <p class="status">Publication Watch is in development now. We show the current version on request. <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20Publication%20Watch">Ask for a demo</a></p>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+ <div class="lead"><h2>Whatever you need AI for</h2>
+ <p>These are starting points, not limits. Where we have built it before, its name is next to it.</p></div>
+ <ul class="list">
+   <li class="built"><h3>Reading documents and pictures</h3><p>From a PDF or a picture with Arabic and English words to a clean table of data.</p><span>Built: Publication Watch</span></li>
+   <li class="built"><h3>Search and matching across both languages</h3><p>Type a name in one language and find it in the other, or with a spelling mistake.</p><span>Built: Publication Watch and IP Agent</span></li>
+   <li class="built"><h3>A management system for your company</h3><p>Clients, deadlines, reports and letters in one place, shaped around your work.</p><span>Built: IP Agent</span></li>
+   <li class="built"><h3>Automating repeated work</h3><p>Letters, reports and backups you used to do by hand are prepared for you.</p><span>Built: IP Agent</span></li>
+   <li class="built"><h3>AI that stays inside your company</h3><p>The models run on your own machines, so client data does not leave.</p><span>Built: Publication Watch</span></li>
+   <li class="built"><h3>Promo videos and ad design</h3><p>Short ads in Arabic and English, for phones and wide screens.</p><span>Built: the IP Agent video</span></li>
+   <li class="offer"><h3>A customer service chatbot</h3><p>It answers customers on your website or WhatsApp, and passes the hard questions to your team.</p><span>A service we offer</span></li>
+   <li class="offer"><h3>An Arabic voice assistant</h3><p>It hears people the way they speak, then answers them or takes their request.</p><span>A service we offer</span></li>
+   <li class="offer"><h3>An assistant that answers from your files</h3><p>Ask about a contract, a policy or an old order. It answers and opens the source.</p><span>A service we offer</span></li>
+   <li class="offer"><h3>Connecting AI to the systems you have</h3><p>We add it to the programs you already use instead of replacing them.</p><span>A service we offer</span></li>
+ </ul>
+ <a class="other" href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20">Your idea is not here? Tell us about it</a>
+</div></section>
+
+<section class="way"><div class="wrap">
+ <h2>How we start</h2>
+ <ol><li><h3>You tell us the problem</h3><p>A WhatsApp message is enough. We ask how the work runs today.</p></li>
+ <li><h3>We try it on a sample</h3><p>A small part of your work, so you see a result before we build the whole system.</p></li>
+ <li><h3>We build and hand over</h3><p>A program that runs at your place, and your team shown how to use it.</p></li></ol>
+</div></section>
+</main>
+
+<div class="contact" id="contact">
+ <canvas id="field3" aria-hidden="true"></canvas>
+ <div class="wrap"><div id="area3"></div></div>
+ <div class="wrap close">
+  <div><h2>Tell us what you want done for you</h2><p>Saqzel was founded by Mohamed Mahdi, who designed and developed IP Agent and Publication Watch.</p></div>
+  <div class="ways"><a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20">WhatsApp<span dir="ltr">+20 10 9939 7603</span></a><a href="mailto:mohamed0mahdi02005@gmail.com">Email<span dir="ltr">mohamed0mahdi02005@gmail.com</span></a></div>
+ </div>
+ <footer class="wrap"><span dir="ltr">© 2026 Saqzel</span><a href="ar/index.html" lang="ar" dir="rtl">اقرأ الموقع بالعربية</a></footer>
+</div>
+<script src="assets/letters.js?v=6"></script>
+<script src="assets/site.js?v=6"></script>
+</body>
+</html>
