@@ -306,7 +306,7 @@ void main(){ float d = length(gl_PointCoord - .5)*2.; float k = smoothstep(1., .
       const d = c.getImageData(0, 0, W, H).data, near = 4, kind = (px, py) => {
         if (px < 0 || py < 0 || px >= W || py >= H) return 0;
         const i = (py * W + px) * 4;
-        return d[i + 3] < 140 || d[i] + d[i + 1] + d[i + 2] > 600 ? 0 : d[i + 1] > 85 ? 2 : 1;
+        return d[i + 3] < 140 ? 0 : d[i + 1] - d[i] > 70 ? 2 : 1;
       };
       const rim = [[], [], []], body = [], leaf = [], edge = [];
       for (let yy = 0; yy < H; yy++) for (let xx = 0; xx < W; xx++) {
