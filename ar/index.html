@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saqzel: ذكاء اصطناعي يفهم العربية والإنجليزية</title>
+<meta name="description" content="Saqzel تبني أنظمة وخدمات ذكاء اصطناعي للشركات: IP Agent لإدارة مكاتب الملكية الفكرية، وPublication Watch لمراقبة نشر العلامات التجارية، وخدمات ذكاء اصطناعي أخرى.">
+<meta property="og:title" content="Saqzel: ذكاء اصطناعي يفهم العربية والإنجليزية">
+<meta property="og:description" content="اكتب اسمك وشاهده يتحول إلى اللغة الأخرى حرفًا بحرف.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saqzel-ai.github.io/ar/">
+<meta property="og:image" content="https://saqzel-ai.github.io/assets/share.png?v=6">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#050f18">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon.png?v=6">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="alternate" hreflang="en" href="../index.html">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/kufam-arabic-wght-normal.woff2">
+<link rel="stylesheet" href="../assets/site.css?v=6">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+ <a class="wordmark" href="#top" dir="ltr"><span><img src="../assets/ip-agent-logo.png" width="299" height="332" alt=""></span>Saqzel</a>
+ <nav aria-label="أقسام الموقع">
+  <a href="#ip-agent">IP Agent</a>
+  <a href="#watch">Publication Watch</a>
+  <a href="#services">الخدمات</a>
+  <a class="tongue" href="../index.html" lang="en" dir="ltr">English</a>
+ </nav>
+ <a class="pill" href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20">كلّمنا على واتساب</a>
+</div></header>
+<div class="hero" id="top">
+ <canvas id="field" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <div class="words">
+   <h1>ذكاء اصطناعي يفهم شغلك بالعربية والإنجليزية</h1>
+   <p>Saqzel شركة من مصر تبني أنظمة وخدمات ذكاء اصطناعي للشركات.</p>
+   <button class="still" id="still" type="button" aria-pressed="false">أوقف الحركة</button>
+  </div>
+  <div id="area"></div>
+ </div>
+</div>
+
+<main>
+<section class="names" id="names"><div class="stage">
+ <canvas id="field2" aria-hidden="true"></canvas>
+ <div class="wrap">
+  <h2 id="scene" aria-live="polite">الاسم نفسه، والحروف نفسها، بلغتين</h2>
+  <div id="area2"></div>
+  <form id="try" novalidate>
+   <label for="name">جرّبها على اسمك أو اسم شركتك</label>
+   <div><input id="name" name="name" maxlength="16" autocomplete="off" spellcheck="false" placeholder="اكتب اسمًا"><button class="pill">حوّله</button></div>
+   <p id="hint">بالعربية أو بالإنجليزية. الكتابة تقريبية، والاسم لا يخرج من جهازك.</p>
+  </form>
+ </div>
+</div></section>
+
+<section class="agent" id="ip-agent"><div class="wrap">
+ <div class="lead">
+  <h2>IP Agent يدير المكتب كله</h2><p>نظام إدارة العلامات التجارية: العملاء والإيداعات والتجديدات والاعتراضات والمدفوعات، بالعربية والإنجليزية.</p></div>
+ <div class="screens">
+  <img class="s1" src="../assets/client-ar.webp" width="1400" height="683" loading="lazy" alt="صفحة عميل في IP Agent وفيها جدول علاماته">
+  <img class="s2" src="../assets/alerts-ar.webp" width="1400" height="373" loading="lazy" alt="عشر قوائم للمواعيد في IP Agent">
+ </div>
+ <p class="small">صور من البرنامج نفسه ببيانات تجريبية.</p>
+ <div class="split">
+  <form class="calc" id="calc"><h3>احسب آخر يوم للاعتراض</h3>
+   <label for="land">دولة النشرة</label>
+   <select id="land"><option value="60">مصر</option><option value="30">الإمارات</option><option value="60">السعودية</option><option value="60">قطر</option><option value="60">الكويت</option><option value="60">عُمان</option><option value="60">البحرين</option><option value="3m">الأردن</option></select>
+   <label for="day">تاريخ النشر</label><input id="day" type="date">
+   <output id="due" for="land day"></output><i class="left" aria-hidden="true"><b></b></i>
+   <p class="small">بالمدد المضبوطة في IP Agent. راجع الموعد مع الجهة الرسمية قبل أن تعتمد عليه.</p></form>
+  <dl><div><dt>صفحة واحدة لكل عميل</dt><dd>علاماته في كل الدول ومواعيده ومدفوعاته، وتقرير Word ترسله له.</dd></div><div><dt>عشر قوائم للمواعيد</dt><dd>التجديد والرسوم والردود والتظلمات، وتظهر في تقويم Outlook أو الهاتف.</dd></div><div><dt>شهادات وخطابات</dt><dd>يربط الشهادات الإماراتية بعلاماتها ويجهز ترجمتها، ومعه ثمانية خطابات Word.</dd></div><div><dt>على سيرفر مكتبك</dt><dd>جهاز واحد في المكتب وباقي الأجهزة من المتصفح، ونسخة احتياطية كل يوم.</dd></div></dl>
+ </div>
+ <figure class="film"><video controls muted playsinline preload="none" width="1280" height="720" poster="../assets/film-ar.webp" src="../assets/film-ar.mp4"></video><button class="pill" id="sound" type="button" aria-pressed="false">شغّل الصوت</button><figcaption>من فيديو IP Agent الإعلاني</figcaption></figure>
+</div></section>
+
+<section class="watch" id="watch"><div class="wrap">
+ <div class="lead">
+  <h2>Publication Watch يقرأ النشرة قبل أن تفوتك علامة</h2>
+  <p>برنامج المراقبة بجانب IP Agent. يقارن كل علامة منشورة بعلامات عملائك: الاسم والنطق والمعنى والشعار. اختر علامة وشاهده يعمل.</p>
+ </div>
+ <div class="desk">
+  <div class="ours"><h3>علامة عميلك</h3><div id="marks" role="group" aria-label="اختر علامة"></div>
+   <p id="tally" aria-live="polite"></p></div>
+  <div class="gazette" id="gazette"><div class="head"><b>نشرة العلامات، عدد تجريبي</b><span>30 علامة</span></div><ul id="notices"></ul><i class="beam" aria-hidden="true"></i></div>
+ </div>
+ <p class="small">الأسماء غير حقيقية. الدرجات والقرارات حسبها محرك Publication Watch نفسه.</p>
+ <div class="facts">
+  <div><h3>يقرأ الكلام داخل الصورة</h3><p>في اختبارنا على نشرة قطر B-348، ربط 299 صورة بإعلاناتها، وقرأ كلمات في 276 منها.</p></div>
+  <div><h3>يلاحظ الشعارات المتشابهة</h3><p>حتى لو كان الشعار معكوسًا أو بالأبيض والأسود. أما تشابه الفكرة، فيتركه لك.</p></div>
+  <div><h3>يتعلم من قراراتك</h3><p>كل نتيجة تقبلها أو ترفضها تدرّبه على طريقة مكتبك، على جهازك أنت.</p></div>
+ </div>
+ <p class="status">Publication Watch قيد التطوير الآن، ونعرض عليك النسخة الحالية عند الطلب. <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20Publication%20Watch">اطلب عرضًا</a></p>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+ <div class="lead"><h2>أي شغل تحتاج فيه ذكاءً اصطناعيًا</h2>
+ <p>هذه بدايات، وليست حدودًا. ما بنيناه من قبل مكتوب بجانبه اسمه.</p></div>
+ <ul class="list">
+   <li class="built"><h3>قراءة المستندات والصور</h3><p>من ملف PDF أو صورة فيها كلام عربي وإنجليزي إلى جدول بيانات جاهز.</p><span>بنينا: Publication Watch</span></li>
+   <li class="built"><h3>بحث ومطابقة بين اللغتين</h3><p>تكتب الاسم بلغة، فيجده البرنامج مكتوبًا باللغة الأخرى أو بخطأ إملائي.</p><span>بنينا: Publication Watch وIP Agent</span></li>
+   <li class="built"><h3>نظام إدارة لشركتك</h3><p>ملفات العملاء والمواعيد والتقارير والخطابات في مكان واحد، مفصّل على شغلك.</p><span>بنينا: IP Agent</span></li>
+   <li class="built"><h3>أتمتة الشغل المتكرر</h3><p>خطابات وتقارير ونسخ احتياطية كنت تعملها بيدك، يجهزها البرنامج عنك.</p><span>بنينا: IP Agent</span></li>
+   <li class="built"><h3>ذكاء اصطناعي داخل شركتك</h3><p>النماذج تعمل على أجهزتك، فبيانات العملاء لا تخرج.</p><span>بنينا: Publication Watch</span></li>
+   <li class="built"><h3>فيديوهات وتصميمات إعلانية</h3><p>إعلانات قصيرة بالعربية والإنجليزية، للموبايل والشاشات.</p><span>بنينا: فيديو IP Agent</span></li>
+   <li class="offer"><h3>شات بوت لخدمة العملاء</h3><p>يرد على أسئلة عملائك على الموقع أو واتساب، ويحوّل الصعب منها لفريقك.</p><span>خدمة نقدمها</span></li>
+   <li class="offer"><h3>مساعد صوتي بالعربية</h3><p>يسمع كلام الناس كما يقولونه، ويرد عليهم أو يسجّل طلبهم.</p><span>خدمة نقدمها</span></li>
+   <li class="offer"><h3>مساعد يجيب من ملفات شركتك</h3><p>اسأله عن عقد أو سياسة أو طلب قديم، فيجيب ويفتح لك المصدر.</p><span>خدمة نقدمها</span></li>
+   <li class="offer"><h3>ربط الذكاء الاصطناعي بأنظمتك</h3><p>نضيفه إلى البرامج التي تعمل بها الآن بدل أن نغيّرها.</p><span>خدمة نقدمها</span></li>
+ </ul>
+ <a class="other" href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20">عندك فكرة ليست هنا؟ احكها لنا</a>
+</div></section>
+
+<section class="way"><div class="wrap">
+ <h2>كيف نبدأ</h2>
+ <ol><li><h3>تحكي لنا المشكلة</h3><p>رسالة واتساب تكفي. نسأل ونفهم كيف يسير الشغل الآن.</p></li>
+ <li><h3>نجرّب على عينة</h3><p>جزء صغير من شغلك، لترى النتيجة قبل أن نبني النظام كله.</p></li>
+ <li><h3>نبني ونسلّم</h3><p>برنامج يشتغل عندك، ونعلّم فريقك كيف يستخدمه.</p></li></ol>
+</div></section>
+</main>
+
+<div class="contact" id="contact">
+ <canvas id="field3" aria-hidden="true"></canvas>
+ <div class="wrap"><div id="area3"></div></div>
+ <div class="wrap close">
+  <div><h2>قل لنا ماذا تريد أن يعمل عنك</h2><p>أسس Saqzel محمد مهدي، الذي صمم IP Agent وPublication Watch وبرمجهما.</p></div>
+  <div class="ways"><a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20">واتساب<span dir="ltr">+20 10 9939 7603</span></a><a href="mailto:mohamed0mahdi02005@gmail.com">إيميل<span dir="ltr">mohamed0mahdi02005@gmail.com</span></a></div>
+ </div>
+ <footer class="wrap"><span dir="ltr">© 2026 Saqzel</span><a href="../index.html" lang="en" dir="ltr">Read this site in English</a></footer>
+</div>
+<script src="../assets/letters.js?v=6"></script>
+<script src="../assets/site.js?v=6"></script>
+</body>
+</html>
