@@ -9,21 +9,21 @@
 <meta property="og:description" content="Type your name and watch it change alphabet, letter by letter.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://saqzel-ai.github.io/">
-<meta property="og:image" content="https://saqzel-ai.github.io/assets/share.png?v=6">
+<meta property="og:image" content="https://saqzel-ai.github.io/assets/share.png?v=11">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#050f18">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/icon.png?v=6">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon.png?v=11">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=11">
 <link rel="alternate" hreflang="ar" href="ar/index.html">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/kufam-arabic-wght-normal.woff2">
-<link rel="stylesheet" href="assets/site.css?v=6">
+<link rel="stylesheet" href="assets/site.css?v=11">
 </head>
 <body>
 <header class="bar"><div class="wrap">
- <a class="wordmark" href="#top" dir="ltr"><span><img src="assets/ip-agent-logo.png" width="299" height="332" alt=""></span>Saqzel</a>
+ <a class="wordmark" href="#top" dir="ltr"><img src="assets/logo-light.png" width="299" height="332" alt="">Saqzel</a>
  <nav aria-label="Site sections">
-  <a href="#ip-agent">IP Agent</a>
   <a href="#watch">Publication Watch</a>
+  <a href="#ip-agent">IP Agent</a>
   <a href="#services">Services</a>
   <a class="tongue" href="ar/index.html" lang="ar" dir="rtl">العربية</a>
  </nav>
@@ -35,6 +35,7 @@
   <div class="words">
    <h1>AI that understands your work, in Arabic and English</h1>
    <p>Saqzel is a company from Egypt that builds AI systems and services for businesses.</p>
+   <a class="pill go" href="#watch">See Publication Watch at work</a>
    <button class="still" id="still" type="button" aria-pressed="false">Pause motion</button>
   </div>
   <div id="area"></div>
@@ -42,6 +43,26 @@
 </div>
 
 <main>
+<section class="watch" id="watch"><div class="wrap">
+ <div class="lead">
+  <h2>Publication Watch reads the gazette before a mark slips past you</h2>
+  <p>The watching program beside IP Agent. It compares every published mark with your clients’ marks: the name, the sound, the meaning and the logo. Pick a mark and watch it work.</p>
+  <p class="why">The UAE has published trademarks every working day since 7 December 2026, and you still have 30 days to oppose.</p>
+ </div>
+ <div class="desk">
+  <div class="ours"><h3>Your client’s mark</h3><div id="marks" role="group" aria-label="Pick a mark"></div>
+   <p id="tally" aria-live="polite"></p></div>
+  <div class="gazette" id="gazette"><div class="head"><b>Trademark gazette, sample issue</b><span>30 marks</span></div><ul id="notices"></ul><i class="beam" aria-hidden="true"></i></div>
+ </div>
+ <p class="small">The names are invented. The scores and decisions were calculated by the Publication Watch engine itself.</p>
+ <div class="facts">
+  <div><h3>It reads the words inside a picture</h3><p>In our test on Qatar gazette B-348 it tied all 299 pictures to their notices and read words in 276 of them.</p></div>
+  <div><h3>It notices look-alike logos</h3><p>Even when a logo is mirrored or in black and white. A similar idea drawn differently is left to you.</p></div>
+  <div><h3>It learns from your decisions</h3><p>Each result you accept or dismiss trains it on how your firm works, on your own computer.</p></div>
+ </div>
+ <p class="status">Publication Watch is in development now. We show the current version on request. <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20Publication%20Watch">Ask for a demo</a></p>
+</div></section>
+
 <section class="names" id="names"><div class="stage">
  <canvas id="field2" aria-hidden="true"></canvas>
  <div class="wrap">
@@ -72,26 +93,16 @@
    <p class="small">Uses the periods set in IP Agent. Confirm the date with the office before you rely on it.</p></form>
   <dl><div><dt>One page for each client</dt><dd>Marks in every country, deadlines and payments, and a Word report to send.</dd></div><div><dt>Ten deadline lists</dt><dd>Renewals, fees, replies and appeals, also in Outlook or a phone calendar.</dd></div><div><dt>Certificates and letters</dt><dd>It files UAE certificates, prepares their translation, and fills eight Word letters.</dd></div><div><dt>On your office server</dt><dd>One computer in the office, the rest in a browser, and a backup every day.</dd></div></dl>
  </div>
+ <details class="more"><summary>More about IP Agent</summary><ul><li><b>Search</b> By Arabic or English name, number, status, class or country, with results in Excel or PDF.</li><li><b>Reply times</b> Counted by country: 30 days in the UAE, 90 in Jordan and 60 elsewhere.</li><li><b>Renewals</b> The alert starts six months before a mark expires.</li><li><b>Many marks at once</b> Add one action to all of them, review it before saving, and undo it later.</li><li><b>Your current records</b> They come in from Excel, and the program finds duplicate numbers and missing dates.</li><li><b>Protection</b> Permissions for each user, a virus scan for files, and an encrypted copy off the server.</li></ul></details>
  <figure class="film"><video controls muted playsinline preload="none" width="1280" height="720" poster="assets/film-en.webp" src="assets/film-en.mp4"></video><button class="pill" id="sound" type="button" aria-pressed="false">Turn sound on</button><figcaption>From the IP Agent promo video</figcaption></figure>
 </div></section>
 
-<section class="watch" id="watch"><div class="wrap">
- <div class="lead">
-  <h2>Publication Watch reads the gazette before a mark slips past you</h2>
-  <p>The watching program beside IP Agent. It compares every published mark with your clients’ marks: the name, the sound, the meaning and the logo. Pick a mark and watch it work.</p>
- </div>
- <div class="desk">
-  <div class="ours"><h3>Your client’s mark</h3><div id="marks" role="group" aria-label="Pick a mark"></div>
-   <p id="tally" aria-live="polite"></p></div>
-  <div class="gazette" id="gazette"><div class="head"><b>Trademark gazette, sample issue</b><span>30 marks</span></div><ul id="notices"></ul><i class="beam" aria-hidden="true"></i></div>
- </div>
- <p class="small">The names are invented. The scores and decisions were calculated by the Publication Watch engine itself.</p>
- <div class="facts">
-  <div><h3>It reads the words inside a picture</h3><p>In our test on Qatar gazette B-348 it tied all 299 pictures to their notices and read words in 276 of them.</p></div>
-  <div><h3>It notices look-alike logos</h3><p>Even when a logo is mirrored or in black and white. A similar idea drawn differently is left to you.</p></div>
-  <div><h3>It learns from your decisions</h3><p>Each result you accept or dismiss trains it on how your firm works, on your own computer.</p></div>
- </div>
- <p class="status">Publication Watch is in development now. We show the current version on request. <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20Publication%20Watch">Ask for a demo</a></p>
+<section class="price" id="price"><div class="wrap">
+ <div><h2>IP Agent by the year</h2>
+  <p>The price follows the number of marks in your office. It covers IP Agent as it works today. Publication Watch is still in development.</p>
+  <a class="pill" href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20the%20IP%20Agent%20yearly%20subscription">Ask about a subscription</a></div>
+ <div><ul><li><span>Up to 500 marks</span><b dir="ltr">$500</b></li><li><span>Up to 1,000 marks</span><b dir="ltr">$1,000</b></li><li><span>Up to 2,000 marks</span><b dir="ltr">$1,500</b></li></ul><p class="small">In US dollars a year.</p>
+  <p class="own">More than 2,000 marks, or want to own the program itself? <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20IP%20Agent">Contact us</a></p></div>
 </div></section>
 
 <section class="services" id="services"><div class="wrap">
@@ -118,6 +129,7 @@
  <li><h3>We try it on a sample</h3><p>A small part of your work, so you see a result before we build the whole system.</p></li>
  <li><h3>We build and hand over</h3><p>A program that runs at your place, and your team shown how to use it.</p></li></ol>
 </div></section>
+<section class="faq" id="faq"><div class="wrap"><h2>Common questions</h2><div><details><summary>Where does our office’s data stay?</summary><p>On one computer in your office. The other computers open IP Agent in a browser.</p></details><details><summary>Can we bring our records in from Excel?</summary><p>Yes, records and logos. You can take them out to Excel again whenever you want.</p></details><details><summary>Does it work in Arabic and English?</summary><p>Yes. The interface is in both, and each mark keeps its Arabic and English names, so search finds it by either.</p></details><details><summary>How are opposition dates counted?</summary><p>30 days in the UAE, 3 months in Jordan, and 60 days in Saudi Arabia, Qatar, Kuwait, Oman, Bahrain and Egypt. Always confirm the date with the office.</p></details><details><summary>What if the server computer fails?</summary><p>The program backs up every day. It can also keep an encrypted copy off that computer and test a restore every month.</p></details><details><summary>Is Publication Watch ready?</summary><p>It is still in development. We show the current version on request.</p></details></div></div></section>
 </main>
 
 <div class="contact" id="contact">
@@ -129,7 +141,7 @@
  </div>
  <footer class="wrap"><span dir="ltr">© 2026 Saqzel</span><a href="ar/index.html" lang="ar" dir="rtl">اقرأ الموقع بالعربية</a></footer>
 </div>
-<script src="assets/letters.js?v=6"></script>
-<script src="assets/site.js?v=6"></script>
+<script src="assets/letters.js?v=11"></script>
+<script src="assets/site.js?v=11"></script>
 </body>
 </html>
