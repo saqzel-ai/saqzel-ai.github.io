@@ -119,7 +119,7 @@ void main(){
 precision mediump float; varying vec3 col; varying float al;
 void main(){ float d = length(gl_PointCoord - .5)*2.; float k = smoothstep(1., .55, d)*al; if (k < .01) discard; gl_FragColor = vec4(min(col, 1.)*k, k); }`;
   // Marker gold, leaf teal, coral, white, sky; then two quiet ones for the falcon's body and the dust.
-  const HUES = [[1, .82, .36], [.27, .9, .82], [1, .6, .5], [.97, 1, 1], [.55, .76, 1], [.36, .56, .66], [.16, .3, .36]];
+  const HUES = [[1, .82, .36], [.27, .9, .82], [1, .6, .5], [.97, 1, 1], [.55, .76, 1], [.5, .68, .8], [.3, .48, .6]];
 
   class LetterField {
     constructor(canvas, area, { dust = 0, many = 26000, few = 9000 } = {}) {
