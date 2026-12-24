@@ -3,70 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Saqzel: ذكاء اصطناعي يفهم العربية والإنجليزية</title>
-<meta name="description" content="Saqzel تبني أنظمة وخدمات ذكاء اصطناعي للشركات: IP Agent لإدارة مكاتب الملكية الفكرية، وPublication Watch لمراقبة نشر العلامات التجارية، وخدمات ذكاء اصطناعي أخرى.">
-<meta property="og:title" content="Saqzel: ذكاء اصطناعي يفهم العربية والإنجليزية">
-<meta property="og:description" content="اكتب اسمك وشاهده يتحول إلى اللغة الأخرى حرفًا بحرف.">
+<title>Saqzel: Publication Watch وIP Agent لمكاتب العلامات التجارية</title>
+<meta name="description" content="Publication Watch يقرأ نشرة العلامات التجارية ويقارنها بعلامات عملائك بالعربية والإنجليزية. ومن Saqzel أيضًا IP Agent لإدارة المكتب، وخدمات ذكاء اصطناعي للشركات.">
+<meta property="og:title" content="Saqzel: Publication Watch وIP Agent لمكاتب العلامات التجارية">
+<meta property="og:description" content="اعرف العلامة المشابهة قبل أن تنتهي مدة الاعتراض.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://saqzel-ai.github.io/ar/">
-<meta property="og:image" content="https://saqzel-ai.github.io/assets/share.png?v=14">
+<meta property="og:image" content="https://saqzel-ai.github.io/assets/share.png?v=20">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#050f18">
-<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon.png?v=14">
-<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=14">
+<meta name="theme-color" content="#102d49">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon.png?v=20">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=20">
 <link rel="alternate" hreflang="en" href="../index.html">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/fonts/kufam-arabic-wght-normal.woff2">
-<link rel="stylesheet" href="../assets/site.css?v=14">
+<link rel="stylesheet" href="../assets/site.css?v=20">
 </head>
 <body>
 <header class="bar"><div class="wrap">
- <a class="wordmark" href="#top" dir="ltr"><img src="../assets/logo-light.png" width="299" height="332" alt="">Saqzel</a>
+ <a class="wordmark" href="#top" dir="ltr"><img src="../assets/falcon-dark.png?v=20" width="476" height="480" alt="">Saqzel</a>
  <nav aria-label="أقسام الموقع">
   <a href="#watch">Publication Watch</a>
-  <a href="#ip-agent">IP Agent</a>
+  <a href="#price">الأسعار</a>
+  <a href="#ip-agent">IP&nbsp;Agent</a>
   <a href="#services">الخدمات</a>
   <a class="tongue" href="../index.html" lang="en" dir="ltr">English</a>
  </nav>
  <a class="pill" href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20">كلّمنا على واتساب</a>
 </div></header>
+
 <div class="hero" id="top">
  <canvas id="field" aria-hidden="true"></canvas>
  <div class="wrap">
   <div class="words">
-   <h1>ذكاء اصطناعي يفهم شغلك بالعربية والإنجليزية</h1>
-   <p>Saqzel شركة من مصر تبني أنظمة وخدمات ذكاء اصطناعي للشركات.</p>
-   <a class="pill go" href="#watch">شاهد Publication Watch يعمل</a>
-   <button class="still" id="still" type="button" aria-pressed="false">أوقف الحركة</button>
+   <h1>اعرف العلامة المشابهة قبل أن تنتهي مدة الاعتراض</h1>
+   <div>
+    <p>Publication Watch محرك من صنعنا للعلامات العربية والإنجليزية. يقرأ النشرة، ويقارن كل علامة فيها بعلامات عملائك في الاسم والنطق والمعنى والشعار.</p>
+    <p class="go"><a class="pill" href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%B9%D8%B1%D8%B6%20Publication%20Watch">اطلب عرضًا</a><a href="#price">شاهد الأسعار</a></p>
+   </div>
   </div>
-  <div id="area"></div>
+  <div class="desk">
+   <div id="area"></div>
+   <div class="ask"><h2>اختر علامة عميل، وشاهد المحرك يبحث عنها</h2><p id="tally" aria-live="polite"></p></div>
+   <div id="marks" role="group" aria-label="علامات العملاء"></div>
+   <div class="gazette" id="gazette"><div class="head"><b>نشرة العلامات، عدد تجريبي</b><span><i class="k alert"></i>تنبيه<i class="k review"></i>للمراجعة، الفئة بعيدة</span></div><ul id="notices"></ul><i class="beam" aria-hidden="true"></i></div>
+  </div>
+  <p class="small">الأسماء غير حقيقية. الدرجات من 100، وحسبها محرك Publication Watch نفسه. <button class="still" id="still" type="button" aria-pressed="false">أوقف الحركة</button></p>
  </div>
 </div>
 
 <main>
-<section class="watch" id="watch"><div class="wrap">
- <div class="lead">
-  <h2>Publication Watch يقرأ النشرة قبل أن تفوتك علامة</h2>
-  <p>برنامج المراقبة بجانب IP Agent. يقارن كل علامة منشورة بعلامات عملائك: الاسم والنطق والمعنى والشعار. اختر علامة وشاهده يعمل.</p>
-  <p class="why">الإمارات تنشر العلامات كل يوم عمل منذ 7 ديسمبر 2026، ومدة الاعتراض ما زالت 30 يومًا.</p>
- </div>
- <div class="desk">
-  <div class="ours"><h3>علامة عميلك</h3><div id="marks" role="group" aria-label="اختر علامة"></div>
-   <p id="tally" aria-live="polite"></p></div>
-  <div class="gazette" id="gazette"><div class="head"><b>نشرة العلامات، عدد تجريبي</b><span>30 علامة</span></div><ul id="notices"></ul><i class="beam" aria-hidden="true"></i></div>
- </div>
- <p class="small">الأسماء غير حقيقية. الدرجات والقرارات حسبها محرك Publication Watch نفسه.</p>
- <div class="facts">
-  <div><h3>يقرأ الكلام داخل الصورة</h3><p>في اختبارنا على نشرة قطر B-348، ربط 299 صورة بإعلاناتها، وقرأ كلمات في 276 منها.</p></div>
-  <div><h3>يلاحظ الشعارات المتشابهة</h3><p>حتى لو كان الشعار معكوسًا أو بالأبيض والأسود. أما تشابه الفكرة، فيتركه لك.</p></div>
-  <div><h3>يتعلم من قراراتك</h3><p>كل نتيجة تقبلها أو ترفضها تدرّبه على طريقة مكتبك، على جهازك أنت.</p></div>
- </div>
- <p class="status">Publication Watch قيد التطوير الآن، ونعرض عليك النسخة الحالية عند الطلب. <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20Publication%20Watch">اطلب عرضًا</a></p>
+<section class="proof"><div class="wrap">
+ <div class="real"><svg viewBox="0 0 227 127" role="img" aria-label="299 صورة، منها 276 قرأ فيها المحرك كلمات"><rect x="0" y="0" width="7" height="7" rx="1"/><rect x="10" y="0" width="7" height="7" rx="1"/><rect x="20" y="0" width="7" height="7" rx="1"/><rect x="30" y="0" width="7" height="7" rx="1"/><rect x="40" y="0" width="7" height="7" rx="1"/><rect x="50" y="0" width="7" height="7" rx="1"/><rect x="60" y="0" width="7" height="7" rx="1"/><rect x="70" y="0" width="7" height="7" rx="1"/><rect x="80" y="0" width="7" height="7" rx="1"/><rect x="90" y="0" width="7" height="7" rx="1"/><rect x="100" y="0" width="7" height="7" rx="1"/><rect x="110" y="0" width="7" height="7" rx="1"/><rect x="120" y="0" width="7" height="7" rx="1"/><rect x="130" y="0" width="7" height="7" rx="1"/><rect x="140" y="0" width="7" height="7" rx="1"/><rect x="150" y="0" width="7" height="7" rx="1"/><rect x="160" y="0" width="7" height="7" rx="1"/><rect x="170" y="0" width="7" height="7" rx="1"/><rect x="180" y="0" width="7" height="7" rx="1"/><rect x="190" y="0" width="7" height="7" rx="1"/><rect x="200" y="0" width="7" height="7" rx="1"/><rect x="210" y="0" width="7" height="7" rx="1"/><rect x="220" y="0" width="7" height="7" rx="1"/><rect x="0" y="10" width="7" height="7" rx="1"/><rect x="10" y="10" width="7" height="7" rx="1"/><rect x="20" y="10" width="7" height="7" rx="1"/><rect x="30" y="10" width="7" height="7" rx="1"/><rect x="40" y="10" width="7" height="7" rx="1"/><rect x="50" y="10" width="7" height="7" rx="1"/><rect x="60" y="10" width="7" height="7" rx="1"/><rect x="70" y="10" width="7" height="7" rx="1"/><rect x="80" y="10" width="7" height="7" rx="1"/><rect x="90" y="10" width="7" height="7" rx="1"/><rect x="100" y="10" width="7" height="7" rx="1"/><rect x="110" y="10" width="7" height="7" rx="1"/><rect x="120" y="10" width="7" height="7" rx="1"/><rect x="130" y="10" width="7" height="7" rx="1"/><rect x="140" y="10" width="7" height="7" rx="1"/><rect x="150" y="10" width="7" height="7" rx="1"/><rect x="160" y="10" width="7" height="7" rx="1"/><rect x="170" y="10" width="7" height="7" rx="1"/><rect x="180" y="10" width="7" height="7" rx="1"/><rect x="190" y="10" width="7" height="7" rx="1"/><rect x="200" y="10" width="7" height="7" rx="1"/><rect x="210" y="10" width="7" height="7" rx="1"/><rect x="220" y="10" width="7" height="7" rx="1"/><rect x="0" y="20" width="7" height="7" rx="1"/><rect x="10" y="20" width="7" height="7" rx="1"/><rect x="20" y="20" width="7" height="7" rx="1"/><rect x="30" y="20" width="7" height="7" rx="1"/><rect x="40" y="20" width="7" height="7" rx="1"/><rect x="50" y="20" width="7" height="7" rx="1"/><rect x="60" y="20" width="7" height="7" rx="1"/><rect x="70" y="20" width="7" height="7" rx="1"/><rect x="80" y="20" width="7" height="7" rx="1"/><rect x="90" y="20" width="7" height="7" rx="1"/><rect x="100" y="20" width="7" height="7" rx="1"/><rect x="110" y="20" width="7" height="7" rx="1"/><rect x="120" y="20" width="7" height="7" rx="1"/><rect x="130" y="20" width="7" height="7" rx="1"/><rect x="140" y="20" width="7" height="7" rx="1"/><rect x="150" y="20" width="7" height="7" rx="1"/><rect x="160" y="20" width="7" height="7" rx="1"/><rect x="170" y="20" width="7" height="7" rx="1"/><rect x="180" y="20" width="7" height="7" rx="1"/><rect x="190" y="20" width="7" height="7" rx="1"/><rect x="200" y="20" width="7" height="7" rx="1"/><rect x="210" y="20" width="7" height="7" rx="1"/><rect x="220" y="20" width="7" height="7" rx="1"/><rect x="0" y="30" width="7" height="7" rx="1"/><rect x="10" y="30" width="7" height="7" rx="1"/><rect x="20" y="30" width="7" height="7" rx="1"/><rect x="30" y="30" width="7" height="7" rx="1"/><rect x="40" y="30" width="7" height="7" rx="1"/><rect x="50" y="30" width="7" height="7" rx="1"/><rect x="60" y="30" width="7" height="7" rx="1"/><rect x="70" y="30" width="7" height="7" rx="1"/><rect x="80" y="30" width="7" height="7" rx="1"/><rect x="90" y="30" width="7" height="7" rx="1"/><rect x="100" y="30" width="7" height="7" rx="1"/><rect x="110" y="30" width="7" height="7" rx="1"/><rect x="120" y="30" width="7" height="7" rx="1"/><rect x="130" y="30" width="7" height="7" rx="1"/><rect x="140" y="30" width="7" height="7" rx="1"/><rect x="150" y="30" width="7" height="7" rx="1"/><rect x="160" y="30" width="7" height="7" rx="1"/><rect x="170" y="30" width="7" height="7" rx="1"/><rect x="180" y="30" width="7" height="7" rx="1"/><rect x="190" y="30" width="7" height="7" rx="1"/><rect x="200" y="30" width="7" height="7" rx="1"/><rect x="210" y="30" width="7" height="7" rx="1"/><rect x="220" y="30" width="7" height="7" rx="1"/><rect x="0" y="40" width="7" height="7" rx="1"/><rect x="10" y="40" width="7" height="7" rx="1"/><rect x="20" y="40" width="7" height="7" rx="1"/><rect x="30" y="40" width="7" height="7" rx="1"/><rect x="40" y="40" width="7" height="7" rx="1"/><rect x="50" y="40" width="7" height="7" rx="1"/><rect x="60" y="40" width="7" height="7" rx="1"/><rect x="70" y="40" width="7" height="7" rx="1"/><rect x="80" y="40" width="7" height="7" rx="1"/><rect x="90" y="40" width="7" height="7" rx="1"/><rect x="100" y="40" width="7" height="7" rx="1"/><rect x="110" y="40" width="7" height="7" rx="1"/><rect x="120" y="40" width="7" height="7" rx="1"/><rect x="130" y="40" width="7" height="7" rx="1"/><rect x="140" y="40" width="7" height="7" rx="1"/><rect x="150" y="40" width="7" height="7" rx="1"/><rect x="160" y="40" width="7" height="7" rx="1"/><rect x="170" y="40" width="7" height="7" rx="1"/><rect x="180" y="40" width="7" height="7" rx="1"/><rect x="190" y="40" width="7" height="7" rx="1"/><rect x="200" y="40" width="7" height="7" rx="1"/><rect x="210" y="40" width="7" height="7" rx="1"/><rect x="220" y="40" width="7" height="7" rx="1"/><rect x="0" y="50" width="7" height="7" rx="1"/><rect x="10" y="50" width="7" height="7" rx="1"/><rect x="20" y="50" width="7" height="7" rx="1"/><rect x="30" y="50" width="7" height="7" rx="1"/><rect x="40" y="50" width="7" height="7" rx="1"/><rect x="50" y="50" width="7" height="7" rx="1"/><rect x="60" y="50" width="7" height="7" rx="1"/><rect x="70" y="50" width="7" height="7" rx="1"/><rect x="80" y="50" width="7" height="7" rx="1"/><rect x="90" y="50" width="7" height="7" rx="1"/><rect x="100" y="50" width="7" height="7" rx="1"/><rect x="110" y="50" width="7" height="7" rx="1"/><rect x="120" y="50" width="7" height="7" rx="1"/><rect x="130" y="50" width="7" height="7" rx="1"/><rect x="140" y="50" width="7" height="7" rx="1"/><rect x="150" y="50" width="7" height="7" rx="1"/><rect x="160" y="50" width="7" height="7" rx="1"/><rect x="170" y="50" width="7" height="7" rx="1"/><rect x="180" y="50" width="7" height="7" rx="1"/><rect x="190" y="50" width="7" height="7" rx="1"/><rect x="200" y="50" width="7" height="7" rx="1"/><rect x="210" y="50" width="7" height="7" rx="1"/><rect x="220" y="50" width="7" height="7" rx="1"/><rect x="0" y="60" width="7" height="7" rx="1"/><rect x="10" y="60" width="7" height="7" rx="1"/><rect x="20" y="60" width="7" height="7" rx="1"/><rect x="30" y="60" width="7" height="7" rx="1"/><rect x="40" y="60" width="7" height="7" rx="1"/><rect x="50" y="60" width="7" height="7" rx="1"/><rect x="60" y="60" width="7" height="7" rx="1"/><rect x="70" y="60" width="7" height="7" rx="1"/><rect x="80" y="60" width="7" height="7" rx="1"/><rect x="90" y="60" width="7" height="7" rx="1"/><rect x="100" y="60" width="7" height="7" rx="1"/><rect x="110" y="60" width="7" height="7" rx="1"/><rect x="120" y="60" width="7" height="7" rx="1"/><rect x="130" y="60" width="7" height="7" rx="1"/><rect x="140" y="60" width="7" height="7" rx="1"/><rect x="150" y="60" width="7" height="7" rx="1"/><rect x="160" y="60" width="7" height="7" rx="1"/><rect x="170" y="60" width="7" height="7" rx="1"/><rect x="180" y="60" width="7" height="7" rx="1"/><rect x="190" y="60" width="7" height="7" rx="1"/><rect x="200" y="60" width="7" height="7" rx="1"/><rect x="210" y="60" width="7" height="7" rx="1"/><rect x="220" y="60" width="7" height="7" rx="1"/><rect x="0" y="70" width="7" height="7" rx="1"/><rect x="10" y="70" width="7" height="7" rx="1"/><rect x="20" y="70" width="7" height="7" rx="1"/><rect x="30" y="70" width="7" height="7" rx="1"/><rect x="40" y="70" width="7" height="7" rx="1"/><rect x="50" y="70" width="7" height="7" rx="1"/><rect x="60" y="70" width="7" height="7" rx="1"/><rect x="70" y="70" width="7" height="7" rx="1"/><rect x="80" y="70" width="7" height="7" rx="1"/><rect x="90" y="70" width="7" height="7" rx="1"/><rect x="100" y="70" width="7" height="7" rx="1"/><rect x="110" y="70" width="7" height="7" rx="1"/><rect x="120" y="70" width="7" height="7" rx="1"/><rect x="130" y="70" width="7" height="7" rx="1"/><rect x="140" y="70" width="7" height="7" rx="1"/><rect x="150" y="70" width="7" height="7" rx="1"/><rect x="160" y="70" width="7" height="7" rx="1"/><rect x="170" y="70" width="7" height="7" rx="1"/><rect x="180" y="70" width="7" height="7" rx="1"/><rect x="190" y="70" width="7" height="7" rx="1"/><rect x="200" y="70" width="7" height="7" rx="1"/><rect x="210" y="70" width="7" height="7" rx="1"/><rect x="220" y="70" width="7" height="7" rx="1"/><rect x="0" y="80" width="7" height="7" rx="1"/><rect x="10" y="80" width="7" height="7" rx="1"/><rect x="20" y="80" width="7" height="7" rx="1"/><rect x="30" y="80" width="7" height="7" rx="1"/><rect x="40" y="80" width="7" height="7" rx="1"/><rect x="50" y="80" width="7" height="7" rx="1"/><rect x="60" y="80" width="7" height="7" rx="1"/><rect x="70" y="80" width="7" height="7" rx="1"/><rect x="80" y="80" width="7" height="7" rx="1"/><rect x="90" y="80" width="7" height="7" rx="1"/><rect x="100" y="80" width="7" height="7" rx="1"/><rect x="110" y="80" width="7" height="7" rx="1"/><rect x="120" y="80" width="7" height="7" rx="1"/><rect x="130" y="80" width="7" height="7" rx="1"/><rect x="140" y="80" width="7" height="7" rx="1"/><rect x="150" y="80" width="7" height="7" rx="1"/><rect x="160" y="80" width="7" height="7" rx="1"/><rect x="170" y="80" width="7" height="7" rx="1"/><rect x="180" y="80" width="7" height="7" rx="1"/><rect x="190" y="80" width="7" height="7" rx="1"/><rect x="200" y="80" width="7" height="7" rx="1"/><rect x="210" y="80" width="7" height="7" rx="1"/><rect x="220" y="80" width="7" height="7" rx="1"/><rect x="0" y="90" width="7" height="7" rx="1"/><rect x="10" y="90" width="7" height="7" rx="1"/><rect x="20" y="90" width="7" height="7" rx="1"/><rect x="30" y="90" width="7" height="7" rx="1"/><rect x="40" y="90" width="7" height="7" rx="1"/><rect x="50" y="90" width="7" height="7" rx="1"/><rect x="60" y="90" width="7" height="7" rx="1"/><rect x="70" y="90" width="7" height="7" rx="1"/><rect x="80" y="90" width="7" height="7" rx="1"/><rect x="90" y="90" width="7" height="7" rx="1"/><rect x="100" y="90" width="7" height="7" rx="1"/><rect x="110" y="90" width="7" height="7" rx="1"/><rect x="120" y="90" width="7" height="7" rx="1"/><rect x="130" y="90" width="7" height="7" rx="1"/><rect x="140" y="90" width="7" height="7" rx="1"/><rect x="150" y="90" width="7" height="7" rx="1"/><rect x="160" y="90" width="7" height="7" rx="1"/><rect x="170" y="90" width="7" height="7" rx="1"/><rect x="180" y="90" width="7" height="7" rx="1"/><rect x="190" y="90" width="7" height="7" rx="1"/><rect x="200" y="90" width="7" height="7" rx="1"/><rect x="210" y="90" width="7" height="7" rx="1"/><rect x="220" y="90" width="7" height="7" rx="1"/><rect x="0" y="100" width="7" height="7" rx="1"/><rect x="10" y="100" width="7" height="7" rx="1"/><rect x="20" y="100" width="7" height="7" rx="1"/><rect x="30" y="100" width="7" height="7" rx="1"/><rect x="40" y="100" width="7" height="7" rx="1"/><rect x="50" y="100" width="7" height="7" rx="1"/><rect x="60" y="100" width="7" height="7" rx="1"/><rect x="70" y="100" width="7" height="7" rx="1"/><rect x="80" y="100" width="7" height="7" rx="1"/><rect x="90" y="100" width="7" height="7" rx="1"/><rect x="100" y="100" width="7" height="7" rx="1"/><rect x="110" y="100" width="7" height="7" rx="1"/><rect x="120" y="100" width="7" height="7" rx="1"/><rect x="130" y="100" width="7" height="7" rx="1"/><rect x="140" y="100" width="7" height="7" rx="1"/><rect x="150" y="100" width="7" height="7" rx="1"/><rect x="160" y="100" width="7" height="7" rx="1"/><rect x="170" y="100" width="7" height="7" rx="1"/><rect x="180" y="100" width="7" height="7" rx="1"/><rect x="190" y="100" width="7" height="7" rx="1"/><rect x="200" y="100" width="7" height="7" rx="1"/><rect x="210" y="100" width="7" height="7" rx="1"/><rect x="220" y="100" width="7" height="7" rx="1"/><rect x="0" y="110" width="7" height="7" rx="1"/><rect x="10" y="110" width="7" height="7" rx="1"/><rect x="20" y="110" width="7" height="7" rx="1"/><rect x="30" y="110" width="7" height="7" rx="1"/><rect x="40" y="110" width="7" height="7" rx="1"/><rect x="50" y="110" width="7" height="7" rx="1"/><rect x="60" y="110" width="7" height="7" rx="1"/><rect x="70" y="110" width="7" height="7" rx="1"/><rect x="80" y="110" width="7" height="7" rx="1"/><rect x="90" y="110" width="7" height="7" rx="1"/><rect x="100" y="110" width="7" height="7" rx="1"/><rect x="110" y="110" width="7" height="7" rx="1"/><rect x="120" y="110" width="7" height="7" rx="1"/><rect x="130" y="110" width="7" height="7" rx="1"/><rect x="140" y="110" width="7" height="7" rx="1"/><rect x="150" y="110" width="7" height="7" rx="1"/><rect x="160" y="110" width="7" height="7" rx="1"/><rect x="170" y="110" width="7" height="7" rx="1"/><rect x="180" y="110" width="7" height="7" rx="1"/><rect x="190" y="110" width="7" height="7" rx="1"/><rect x="200" y="110" width="7" height="7" rx="1"/><rect x="210" y="110" width="7" height="7" rx="1"/><rect x="220" y="110" width="7" height="7" rx="1"/><rect x="0" y="120" width="7" height="7" rx="1" class="dim"/><rect x="10" y="120" width="7" height="7" rx="1" class="dim"/><rect x="20" y="120" width="7" height="7" rx="1" class="dim"/><rect x="30" y="120" width="7" height="7" rx="1" class="dim"/><rect x="40" y="120" width="7" height="7" rx="1" class="dim"/><rect x="50" y="120" width="7" height="7" rx="1" class="dim"/><rect x="60" y="120" width="7" height="7" rx="1" class="dim"/><rect x="70" y="120" width="7" height="7" rx="1" class="dim"/><rect x="80" y="120" width="7" height="7" rx="1" class="dim"/><rect x="90" y="120" width="7" height="7" rx="1" class="dim"/><rect x="100" y="120" width="7" height="7" rx="1" class="dim"/><rect x="110" y="120" width="7" height="7" rx="1" class="dim"/><rect x="120" y="120" width="7" height="7" rx="1" class="dim"/><rect x="130" y="120" width="7" height="7" rx="1" class="dim"/><rect x="140" y="120" width="7" height="7" rx="1" class="dim"/><rect x="150" y="120" width="7" height="7" rx="1" class="dim"/><rect x="160" y="120" width="7" height="7" rx="1" class="dim"/><rect x="170" y="120" width="7" height="7" rx="1" class="dim"/><rect x="180" y="120" width="7" height="7" rx="1" class="dim"/><rect x="190" y="120" width="7" height="7" rx="1" class="dim"/><rect x="200" y="120" width="7" height="7" rx="1" class="dim"/><rect x="210" y="120" width="7" height="7" rx="1" class="dim"/><rect x="220" y="120" width="7" height="7" rx="1" class="dim"/></svg>
+ <div><h2>اختبرناه على نشرة حقيقية: قطر B-348</h2>
+  <p><b>276</b> صورة قرأ المحرك الكلمات المكتوبة داخلها، من 299 صورة ربطها كلها بإعلاناتها.</p></div></div>
+</div></section>
+
+<section class="catch paper" id="watch"><div class="wrap">
+ <div class="lead"><h2>يلاحظ ما لا يظهر في بحث عادي بالاسم</h2>
+  <p>يعمل على جهاز مكتبك، فعلامات عملائك لا تخرج منه. أما تشابه الفكرة بين رسمين مختلفين، فيتركه لحكمك.</p></div>
+ <ul class="pairs"><li class="top"><i>علامة عميلك</i><i>في النشرة</i></li><li><span>الاسم بحروف أخرى</span><b lang="en" dir="ltr">VELTORA</b><b lang="ar" dir="rtl">فيلتورا</b></li><li><span>كلمة تُنطق مثلها</span><b lang="en" dir="ltr">VELTORA</b><b lang="en" dir="ltr">FELTORA</b></li><li><span>حرف واحد مختلف</span><b lang="en" dir="ltr">GOLDEN SUN</b><b lang="en" dir="ltr">GOLDAN SUN</b></li><li><span>المعنى نفسه بلغة أخرى</span><b lang="en" dir="ltr">GOLDEN SUN</b><b lang="ar" dir="rtl">الشمس الذهبية</b></li><li><span>الشعار معكوسًا أو بالأبيض والأسود</span><b><img src="../assets/falcon-color.png" width="476" height="480" alt="شعار"></b><b><img class="flip" src="../assets/falcon-color.png" width="476" height="480" alt="الشعار نفسه معكوسًا وبدون ألوان"></b></li></ul>
+ <p class="learn"><b>قريبًا: يتعلم من قراراتك</b> كل نتيجة تقبلها أو ترفضها تدرّبه على طريقة مكتبك.</p>
 </div></section>
 
 <section class="names" id="names"><div class="stage">
  <canvas id="field2" aria-hidden="true"></canvas>
  <div class="wrap">
-  <h2 id="scene" aria-live="polite">الاسم نفسه، والحروف نفسها، بلغتين</h2>
+  <h2 id="scene" aria-live="polite">الاسم نفسه، حرفًا بحرف، بلغتين</h2>
   <div id="area2"></div>
   <form id="try" novalidate>
    <label for="name">جرّبها على اسمك أو اسم شركتك</label>
@@ -76,76 +78,80 @@
  </div>
 </div></section>
 
+<section class="people paper" id="people"><div class="wrap">
+ <h2>وراء المحرك أكثر من 25 سنة في العلامات التجارية</h2>
+ <div class="two">
+  <div><h3 dir="ltr">Mahdi Aboelseoud</h3><p class="role">شريك مؤسس <a href="https://www.linkedin.com/in/mahdi-aboelseoud-61a393394" dir="ltr">LinkedIn</a></p>
+   <p>خبير علامات تجارية سابق في وزارة الاقتصاد والسياحة بالإمارات من 2009 إلى 2022، وقبلها فاحص علامات تجارية في مصر. بنى الجانب الإجرائي والقانوني للبرنامج ودرّب الذكاء الاصطناعي فيه.</p></div>
+  <div><h3>محمد مهدي</h3><p class="role">المؤسس</p>
+   <p>صمم Publication Watch وIP&nbsp;Agent وبرمجهما.</p></div>
+ </div>
+</div></section>
+
+<section class="price paper" id="price"><div class="wrap">
+ <div class="lead"><h2>اشتراك سنوي في Publication&nbsp;Watch</h2>
+  <p>محرك مستقل، تشترك فيه وحده أو بجانب IP&nbsp;Agent. السعر حسب عدد علامات عملائك التي يراقبها.</p></div>
+ 
+ <table><thead><tr><th scope="col">حتى 1,000 علامة</th><th scope="col">حتى 2,000 علامة</th><th scope="col">حتى 4,000 علامة</th></tr></thead><tbody><tr><td dir="ltr">$500</td><td dir="ltr">$1,000</td><td dir="ltr">$1,500</td></tr></tbody></table>
+ <p class="small">بالدولار الأمريكي في السنة.</p>
+ <p class="phase">Publication Watch قيد التطوير الآن، ونعرض عليك النسخة الحالية عند الطلب.</p>
+ <div class="after"><a class="pill" href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20%D9%81%D9%8A%20Publication%20Watch">اسأل عن الاشتراك</a>
+  <div><h3>متابعة يومية للنشرة</h3><p>الإمارات تنشر العلامات كل يوم عمل منذ 7 ديسمبر 2026، ومدة الاعتراض 30 يومًا. للمكاتب التي تتابع هذه الدول اشتراك منفصل. <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9%20%D9%84%D9%84%D9%86%D8%B4%D8%B1%D8%A9">اسأل عن السعر</a></p></div></div>
+</div></section>
+
 <section class="agent" id="ip-agent"><div class="wrap">
  <div class="lead">
-  <h2>IP Agent يدير المكتب كله</h2><p>نظام إدارة العلامات التجارية: العملاء والإيداعات والتجديدات والاعتراضات والمدفوعات، بالعربية والإنجليزية.</p></div>
+  <h2>IP&nbsp;Agent يدير المكتب كله</h2><p>نظام إدارة العلامات التجارية: العملاء والإيداعات والتجديدات والاعتراضات والمدفوعات، بالعربية والإنجليزية.</p></div>
  <div class="screens">
   <img class="s1" src="../assets/client-ar.webp" width="1400" height="683" loading="lazy" alt="صفحة عميل في IP Agent وفيها جدول علاماته">
   <img class="s2" src="../assets/alerts-ar.webp" width="1400" height="373" loading="lazy" alt="عشر قوائم للمواعيد في IP Agent">
  </div>
  <p class="small">صور من البرنامج نفسه ببيانات تجريبية.</p>
+ <dl class="feats"><div><dt>صفحة واحدة لكل عميل</dt><dd>علاماته في كل الدول ومواعيده ومدفوعاته، وتقرير Word ترسله له.</dd></div><div><dt>عشر قوائم للمواعيد</dt><dd>التجديد والرسوم والردود والتظلمات، وتظهر في تقويم Outlook أو الهاتف.</dd></div><div><dt>شهادات وخطابات</dt><dd>يربط الشهادات الإماراتية بعلاماتها ويجهز ترجمتها، ومعه ثمانية خطابات Word.</dd></div><div><dt>على سيرفر مكتبك</dt><dd>جهاز واحد في المكتب وباقي الأجهزة من المتصفح، ونسخة احتياطية كل يوم.</dd></div></dl>
  <div class="split">
   <form class="calc" id="calc"><h3>احسب آخر يوم للاعتراض</h3>
-   <label for="land">دولة النشرة</label>
-   <select id="land"><option value="60">مصر</option><option value="30">الإمارات</option><option value="60">السعودية</option><option value="60">قطر</option><option value="60">الكويت</option><option value="60">عُمان</option><option value="60">البحرين</option><option value="3m">الأردن</option></select>
-   <label for="day">تاريخ النشر</label><input id="day" type="date">
+   <div><label for="land">دولة النشرة</label>
+   <select id="land"><option value="30">الإمارات</option><option value="60">السعودية</option><option value="60">قطر</option><option value="60">الكويت</option><option value="60">عُمان</option><option value="60">البحرين</option><option value="3m">الأردن</option><option value="60">مصر</option></select></div>
+   <div><label for="day">تاريخ النشر</label><input id="day" type="date"></div>
    <output id="due" for="land day"></output><i class="left" aria-hidden="true"><b></b></i>
-   <p class="small">بالمدد المضبوطة في IP Agent. راجع الموعد مع الجهة الرسمية قبل أن تعتمد عليه.</p></form>
-  <dl><div><dt>صفحة واحدة لكل عميل</dt><dd>علاماته في كل الدول ومواعيده ومدفوعاته، وتقرير Word ترسله له.</dd></div><div><dt>عشر قوائم للمواعيد</dt><dd>التجديد والرسوم والردود والتظلمات، وتظهر في تقويم Outlook أو الهاتف.</dd></div><div><dt>شهادات وخطابات</dt><dd>يربط الشهادات الإماراتية بعلاماتها ويجهز ترجمتها، ومعه ثمانية خطابات Word.</dd></div><div><dt>على سيرفر مكتبك</dt><dd>جهاز واحد في المكتب وباقي الأجهزة من المتصفح، ونسخة احتياطية كل يوم.</dd></div></dl>
+   <p class="small">بالمدد المضبوطة في IP&nbsp;Agent. راجع الموعد مع الجهة الرسمية قبل أن تعتمد عليه.</p></form>
+  <figure class="film"><video controls muted playsinline preload="none" width="1280" height="720" poster="../assets/film-ar.webp" src="../assets/film-ar.mp4"></video><figcaption>من فيديو IP&nbsp;Agent الإعلاني <button id="sound" type="button" aria-pressed="false">شغّل الصوت</button></figcaption></figure>
  </div>
- <details class="more"><summary>تفاصيل أكثر عن IP Agent</summary><ul><li><b>البحث</b> بالاسم العربي أو الإنجليزي أو الرقم أو الحالة أو الفئة أو الدولة، والنتائج في Excel أو PDF.</li><li><b>مدد الرد</b> تُحسب حسب الدولة: 30 يومًا في الإمارات، و90 في الأردن، و60 في باقي الدول.</li><li><b>التجديد</b> يبدأ التنبيه قبل الانتهاء بستة أشهر.</li><li><b>علامات كثيرة مرة واحدة</b> أضف إجراءً واحدًا لها كلها، وراجعه قبل الحفظ، وتراجع عنه بعده.</li><li><b>بياناتك الحالية</b> تنتقل من Excel، ويجد البرنامج الأرقام المكررة والتواريخ الناقصة.</li><li><b>الحماية</b> صلاحيات لكل مستخدم، وفحص الملفات من الفيروسات، ونسخة مشفرة خارج السيرفر.</li></ul></details>
- <figure class="film"><video controls muted playsinline preload="none" width="1280" height="720" poster="../assets/film-ar.webp" src="../assets/film-ar.mp4"></video><button class="pill" id="sound" type="button" aria-pressed="false">شغّل الصوت</button><figcaption>من فيديو IP Agent الإعلاني</figcaption></figure>
+ <details class="more"><summary>تفاصيل أكثر عن IP&nbsp;Agent</summary><ul><li><b>البحث</b> بالاسم العربي أو الإنجليزي أو الرقم أو الحالة أو الفئة أو الدولة، والنتائج في Excel أو PDF.</li><li><b>مدد الرد</b> تُحسب حسب الدولة: 30 يومًا في الإمارات، و90 في الأردن، و60 في باقي الدول.</li><li><b>التجديد</b> يبدأ التنبيه قبل الانتهاء بستة أشهر.</li><li><b>علامات كثيرة مرة واحدة</b> أضف إجراءً واحدًا لها كلها، وراجعه قبل الحفظ، وتراجع عنه بعده.</li><li><b>بياناتك الحالية</b> تنتقل من Excel، ويجد البرنامج الأرقام المكررة والتواريخ الناقصة.</li><li><b>الحماية</b> صلاحيات لكل مستخدم، وفحص الملفات من الفيروسات، ونسخة مشفرة خارج السيرفر.</li></ul></details>
 </div></section>
 
-<section class="price" id="price"><div class="wrap">
- <div><h2>اشتراك سنوي في IP Agent</h2>
-  <p>السعر حسب عدد العلامات في مكتبك، ويشمل التركيب وتدريب الموظفين وكل نسخة جديدة من IP Agent.</p><p>ومعه استشارات في العلامات التجارية من الشريك المؤسس.</p>
-  <a class="pill" href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20IP%20Agent%20%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A">اسأل عن الاشتراك</a></div>
- <div><ul><li><span>حتى 500 علامة</span><b dir="ltr">$500</b></li><li><span>حتى 1,000 علامة</span><b dir="ltr">$1,000</b></li><li><span>حتى 2,000 علامة</span><b dir="ltr">$1,500</b></li></ul><p class="small">بالدولار الأمريكي في السنة.</p>
-  <p class="own">عندك أكثر من 2,000 علامة؟ <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20IP%20Agent">تواصل معنا</a></p></div>
- <div class="extras">
-  <div><h3>متابعة يومية للنشرة</h3><p>اشتراك منفصل لمن يتابع دولًا تنشر العلامات كل يوم عمل، مثل الإمارات. يعتمد على Publication Watch، وهو قيد التطوير الآن. <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9%20%D8%A7%D9%84%D9%8A%D9%88%D9%85%D9%8A%D8%A9%20%D9%84%D9%84%D9%86%D8%B4%D8%B1%D8%A9">اسأل عن السعر</a></p></div>
-  <div><h3>للمكاتب الكبيرة</h3><b>حوالي <span dir="ltr">$10,000</span> شاملة السفر</b><p>يمتلك مكتبك نسخته من البرنامج لاستخدامه وحده، مع عقد 5 سنوات. حقوق البرنامج كلها تبقى لشركة Saqzel، والعقد يمنع الهندسة العكسية وإعادة البيع. نركّبه بأنفسنا على أجهزة مكتبك لتبقى بياناتك سرية، وندرّب الذكاء الاصطناعي على شغلك، ونؤتمت مزيدًا من مهامك المتكررة. <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%85%D9%83%D8%A7%D8%AA%D8%A8%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%D8%A9">اسأل عن العرض</a></p></div>
- </div>
+<section class="price second" id="ip-price"><div class="wrap">
+ <div class="lead"><h2>اشتراك سنوي في IP&nbsp;Agent</h2>
+  <p>يشمل التركيب وتدريب الموظفين وكل نسخة جديدة، ومعه استشارات في العلامات التجارية من الشريك المؤسس.</p></div>
+ <table><thead><tr><th scope="col">حتى 500 علامة</th><th scope="col">حتى 1,000 علامة</th><th scope="col">حتى 2,000 علامة</th></tr></thead><tbody><tr><td dir="ltr">$500</td><td dir="ltr">$1,000</td><td dir="ltr">$1,500</td></tr></tbody></table>
+ <p class="small">بالدولار الأمريكي في السنة. عندك أكثر من 2,000 علامة؟ <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20IP%20Agent%20%D9%84%D8%A3%D9%83%D8%AB%D8%B1%20%D9%85%D9%86%202%2C000%20%D8%B9%D9%84%D8%A7%D9%85%D8%A9">تواصل معنا</a></p>
+ <div class="after"><a class="pill" href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20IP%20Agent%20%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A">اسأل عن الاشتراك</a>
+  <details class="big"><summary><span>للمكاتب الكبيرة: نسخة يملكها مكتبك</span><b>حوالي <span dir="ltr">$10,000</span> شاملة السفر</b></summary>
+   <p>يمتلك مكتبك نسخته من البرنامج لاستخدامه وحده، مع عقد 5 سنوات. نركّبه بأنفسنا على أجهزة مكتبك لتبقى بياناتك سرية، وندرّب الذكاء الاصطناعي على شغلك، ونؤتمت مزيدًا من مهامك المتكررة. حقوق البرنامج كلها تبقى لشركة Saqzel، والعقد يمنع الهندسة العكسية وإعادة البيع. <a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%85%D9%83%D8%A7%D8%AA%D8%A8%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%D8%A9">اسأل عن العرض</a></p></details></div>
 </div></section>
 
 <section class="services" id="services"><div class="wrap">
- <div class="lead"><h2>أي شغل تحتاج فيه ذكاءً اصطناعيًا</h2>
- <p>هذه بدايات، وليست حدودًا. ما بنيناه من قبل مكتوب بجانبه اسمه.</p></div>
- <ul class="list">
-   <li class="built"><h3>قراءة المستندات والصور</h3><p>من ملف PDF أو صورة فيها كلام عربي وإنجليزي إلى جدول بيانات جاهز.</p><span>بنينا: Publication Watch</span></li>
-   <li class="built"><h3>بحث ومطابقة بين اللغتين</h3><p>تكتب الاسم بلغة، فيجده البرنامج مكتوبًا باللغة الأخرى أو بخطأ إملائي.</p><span>بنينا: Publication Watch وIP Agent</span></li>
-   <li class="built"><h3>نظام إدارة لشركتك</h3><p>ملفات العملاء والمواعيد والتقارير والخطابات في مكان واحد، مفصّل على شغلك.</p><span>بنينا: IP Agent</span></li>
-   <li class="built"><h3>أتمتة الشغل المتكرر</h3><p>خطابات وتقارير ونسخ احتياطية كنت تعملها بيدك، يجهزها البرنامج عنك.</p><span>بنينا: IP Agent</span></li>
-   <li class="built"><h3>ذكاء اصطناعي داخل شركتك</h3><p>النماذج تعمل على أجهزتك، فبيانات العملاء لا تخرج.</p><span>بنينا: Publication Watch</span></li>
-   <li class="built"><h3>فيديوهات وتصميمات إعلانية</h3><p>إعلانات قصيرة بالعربية والإنجليزية، للموبايل والشاشات.</p><span>بنينا: فيديو IP Agent</span></li>
-   <li class="offer"><h3>شات بوت لخدمة العملاء</h3><p>يرد على أسئلة عملائك على الموقع أو واتساب، ويحوّل الصعب منها لفريقك.</p><span>خدمة نقدمها</span></li>
-   <li class="offer"><h3>مساعد صوتي بالعربية</h3><p>يسمع كلام الناس كما يقولونه، ويرد عليهم أو يسجّل طلبهم.</p><span>خدمة نقدمها</span></li>
-   <li class="offer"><h3>مساعد يجيب من ملفات شركتك</h3><p>اسأله عن عقد أو سياسة أو طلب قديم، فيجيب ويفتح لك المصدر.</p><span>خدمة نقدمها</span></li>
-   <li class="offer"><h3>ربط الذكاء الاصطناعي بأنظمتك</h3><p>نضيفه إلى البرامج التي تعمل بها الآن بدل أن نغيّرها.</p><span>خدمة نقدمها</span></li>
- </ul>
- <a class="other" href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20">عندك فكرة ليست هنا؟ احكها لنا</a>
+ <div class="lead"><h2>ونبني لشركتك أيضًا</h2>
+ <p>Saqzel شركة من مصر تبني أنظمة وخدمات ذكاء اصطناعي للشركات في أي مجال.</p></div>
+ <h3>بنيناه من قبل، في Publication Watch وIP&nbsp;Agent</h3><ul><li><h4>قراءة المستندات والصور</h4><p>من ملف PDF أو صورة إلى جدول بيانات جاهز.</p></li><li><h4>بحث ومطابقة بين اللغتين</h4><p>تكتب الاسم بلغة، فيجده البرنامج باللغة الأخرى.</p></li><li><h4>نظام إدارة لشركتك</h4><p>العملاء والمواعيد والتقارير والخطابات في مكان واحد.</p></li><li><h4>أتمتة الشغل المتكرر</h4><p>خطابات وتقارير ونسخ احتياطية يجهزها البرنامج عنك.</p></li><li><h4>ذكاء اصطناعي داخل شركتك</h4><p>النماذج تعمل على أجهزتك، فبيانات العملاء لا تخرج.</p></li><li><h4>فيديوهات وتصميمات إعلانية</h4><p>إعلانات قصيرة بالعربية والإنجليزية.</p></li></ul>
+ <h3>ونقدمه أيضًا</h3><ul><li><h4>شات بوت لخدمة العملاء</h4><p>يرد على الموقع أو واتساب، ويحوّل الصعب لفريقك.</p></li><li><h4>مساعد صوتي بالعربية</h4><p>يسمع كلام الناس كما يقولونه، ويسجّل طلبهم.</p></li><li><h4>مساعد يجيب من ملفاتك</h4><p>اسأله عن عقد أو طلب قديم، فيفتح لك المصدر.</p></li><li><h4>ربط الذكاء الاصطناعي بأنظمتك</h4><p>نضيفه إلى برامجك الحالية بدل أن نغيّرها.</p></li></ul>
+ <ol><li><b>تحكي لنا المشكلة</b> رسالة واتساب تكفي.</li><li><b>نجرّب على عينة</b> ترى النتيجة قبل أن نبني النظام كله.</li><li><b>نبني ونسلّم</b> يشتغل عندك، ونعلّم فريقك استخدامه.</li></ol>
+ <a class="pill" href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%20%D9%84%D8%B4%D8%B1%D9%83%D8%AA%D9%8A">احكِ لنا فكرتك</a>
 </div></section>
 
-<section class="way"><div class="wrap">
- <h2>كيف نبدأ</h2>
- <ol><li><h3>تحكي لنا المشكلة</h3><p>رسالة واتساب تكفي. نسأل ونفهم كيف يسير الشغل الآن.</p></li>
- <li><h3>نجرّب على عينة</h3><p>جزء صغير من شغلك، لترى النتيجة قبل أن نبني النظام كله.</p></li>
- <li><h3>نبني ونسلّم</h3><p>برنامج يشتغل عندك، ونعلّم فريقك كيف يستخدمه.</p></li></ol>
-</div></section>
-<section class="faq" id="faq"><div class="wrap"><h2>أسئلة شائعة</h2><div><details><summary>أين تبقى بيانات مكتبنا؟</summary><p>على جهاز واحد في مكتبك، وباقي الأجهزة تفتح IP Agent من المتصفح.</p></details><details><summary>هل ننقل سجلاتنا من Excel؟</summary><p>نعم، السجلات والشعارات. وتستطيع إخراجها إلى Excel متى أردت.</p></details><details><summary>هل يعمل بالعربية والإنجليزية؟</summary><p>نعم. الواجهة باللغتين، والعلامة تُحفظ باسمها العربي والإنجليزي ويجدها البحث بأيهما.</p></details><details><summary>كيف تُحسب مواعيد الاعتراض؟</summary><p>30 يومًا في الإمارات، و3 أشهر في الأردن، و60 يومًا في السعودية وقطر والكويت وعُمان والبحرين ومصر. راجع الموعد دائمًا مع الجهة الرسمية.</p></details><details><summary>ماذا لو تعطل جهاز السيرفر؟</summary><p>يأخذ البرنامج نسخة احتياطية كل يوم، ويمكنه حفظ نسخة مشفرة خارج الجهاز وتجربة استرجاعها كل شهر.</p></details><details><summary>هل Publication Watch جاهز؟</summary><p>ما زال قيد التطوير، ونعرض عليك النسخة الحالية عند الطلب.</p></details></div></div></section>
+<section class="faq paper" id="faq"><div class="wrap"><h2>أسئلة شائعة</h2><div><details><summary>هل Publication Watch جاهز؟</summary><p>القراءة والمقارنة تعملان، والنتائج في أول الصفحة حسبها المحرك بنفسه. ونستكمل الآن الأجزاء الأخيرة من البرنامج. نعرض عليك النسخة الحالية قبل أن تشترك.</p></details><details><summary>أين تبقى بيانات مكتبنا؟</summary><p>على أجهزة مكتبك. Publication Watch يعمل على جهازك، وIP&nbsp;Agent على جهاز واحد في المكتب وباقي الأجهزة تفتحه من المتصفح.</p></details><details><summary>هل ننقل سجلاتنا من Excel؟</summary><p>نعم، السجلات والشعارات إلى IP&nbsp;Agent. وتستطيع إخراجها إلى Excel متى أردت.</p></details><details><summary>هل يعمل IP&nbsp;Agent بالعربية والإنجليزية؟</summary><p>نعم. الواجهة باللغتين، والعلامة تُحفظ باسمها العربي والإنجليزي ويجدها البحث بأيهما.</p></details><details><summary>كيف تُحسب مواعيد الاعتراض؟</summary><p>30 يومًا في الإمارات، و3 أشهر في الأردن، و60 يومًا في السعودية وقطر والكويت وعُمان والبحرين ومصر. راجع الموعد دائمًا مع الجهة الرسمية.</p></details><details><summary>ماذا لو تعطل جهاز السيرفر؟</summary><p>يأخذ IP&nbsp;Agent نسخة احتياطية كل يوم، ويمكنه حفظ نسخة مشفرة خارج الجهاز وتجربة استرجاعها كل شهر.</p></details></div></div></section>
 </main>
 
 <div class="contact" id="contact">
  <canvas id="field3" aria-hidden="true"></canvas>
  <div class="wrap"><div id="area3"></div></div>
  <div class="wrap close">
-  <div><h2>قل لنا ماذا تريد أن يعمل عنك</h2><p>أسس Saqzel محمد مهدي، الذي صمم IP Agent وPublication Watch وبرمجهما.</p><p class="who"><b dir="ltr">Mahdi Aboelseoud</b>، شريك مؤسس <a href="https://www.linkedin.com/in/mahdi-aboelseoud-61a393394" dir="ltr">LinkedIn</a><br>خبير علامات تجارية سابق في وزارة الاقتصاد والسياحة بالإمارات من 2009 إلى 2022، وقبلها فاحص علامات تجارية في مصر. أكثر من 25 سنة في المجال.<br>بنى الجانب الإجرائي والقانوني للبرنامج ودرّب الذكاء الاصطناعي فيه.</p></div>
-  <div class="ways"><a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20">واتساب<span dir="ltr">+20 10 9939 7603</span></a><a href="mailto:mohamed0mahdi02005@gmail.com">إيميل<span dir="ltr">mohamed0mahdi02005@gmail.com</span></a></div>
+  <h2>شاهده يعمل على علامات عملائك</h2>
+  <div class="ways"><a href="https://wa.me/201099397603?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%20Saqzel%20%D9%88%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D9%86%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%B9%D8%B1%D8%B6%20Publication%20Watch">واتساب<span dir="ltr">+20 10 9939 7603</span></a><a href="mailto:mohamed0mahdi02005@gmail.com">إيميل<span dir="ltr">mohamed0mahdi02005@gmail.com</span></a></div>
  </div>
  <footer class="wrap"><span dir="ltr">© 2026 Saqzel</span><a href="../index.html" lang="en" dir="ltr">Read this site in English</a></footer>
 </div>
-<script src="../assets/letters.js?v=14"></script>
-<script src="../assets/site.js?v=14"></script>
+<script src="../assets/letters.js?v=20"></script>
+<script src="../assets/site.js?v=20"></script>
 </body>
 </html>
