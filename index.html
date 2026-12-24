@@ -3,64 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Saqzel: AI that understands Arabic and English</title>
-<meta name="description" content="Saqzel builds AI systems and services for companies: IP Agent for running IP firms, Publication Watch for trademark gazettes, and other AI services.">
-<meta property="og:title" content="Saqzel: AI that understands Arabic and English">
-<meta property="og:description" content="Type your name and watch it change alphabet, letter by letter.">
+<title>Saqzel: Publication Watch and IP Agent for trademark offices</title>
+<meta name="description" content="Publication Watch reads the trademark gazette and compares it with your clients’ marks in Arabic and English. Also from Saqzel: IP Agent for running the office, and AI services for companies.">
+<meta property="og:title" content="Saqzel: Publication Watch and IP Agent for trademark offices">
+<meta property="og:description" content="Catch the similar trademark before the time to oppose runs out.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://saqzel-ai.github.io/">
-<meta property="og:image" content="https://saqzel-ai.github.io/assets/share.png?v=14">
+<meta property="og:image" content="https://saqzel-ai.github.io/assets/share.png?v=20">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#050f18">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/icon.png?v=14">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=14">
+<meta name="theme-color" content="#102d49">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon.png?v=20">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=20">
 <link rel="alternate" hreflang="ar" href="ar/index.html">
-<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/kufam-arabic-wght-normal.woff2">
-<link rel="stylesheet" href="assets/site.css?v=14">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/kufam-latin-wght-normal.woff2">
+<link rel="stylesheet" href="assets/site.css?v=20">
 </head>
 <body>
 <header class="bar"><div class="wrap">
- <a class="wordmark" href="#top" dir="ltr"><img src="assets/logo-light.png" width="299" height="332" alt="">Saqzel</a>
+ <a class="wordmark" href="#top" dir="ltr"><img src="assets/falcon-dark.png?v=20" width="476" height="480" alt="">Saqzel</a>
  <nav aria-label="Site sections">
   <a href="#watch">Publication Watch</a>
-  <a href="#ip-agent">IP Agent</a>
+  <a href="#price">Prices</a>
+  <a href="#ip-agent">IP&nbsp;Agent</a>
   <a href="#services">Services</a>
   <a class="tongue" href="ar/index.html" lang="ar" dir="rtl">العربية</a>
  </nav>
  <a class="pill" href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20">WhatsApp us</a>
 </div></header>
+
 <div class="hero" id="top">
  <canvas id="field" aria-hidden="true"></canvas>
  <div class="wrap">
   <div class="words">
-   <h1>AI that understands your work, in Arabic and English</h1>
-   <p>Saqzel is a company from Egypt that builds AI systems and services for businesses.</p>
-   <a class="pill go" href="#watch">See Publication Watch at work</a>
-   <button class="still" id="still" type="button" aria-pressed="false">Pause motion</button>
+   <h1>Catch the similar trademark before the time to oppose runs out</h1>
+   <div>
+    <p>Publication Watch is our own engine, built for Arabic and English marks. It reads the gazette and compares every mark in it with your clients’ marks: name, sound, meaning and logo.</p>
+    <p class="go"><a class="pill" href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20a%20Publication%20Watch%20demo">Ask for a demo</a><a href="#price">See the prices</a></p>
+   </div>
   </div>
-  <div id="area"></div>
+  <div class="desk">
+   <div id="area"></div>
+   <div class="ask"><h2>Pick a client’s mark and watch the engine look for it</h2><p id="tally" aria-live="polite"></p></div>
+   <div id="marks" role="group" aria-label="Clients’ marks"></div>
+   <div class="gazette" id="gazette"><div class="head"><b>Trademark gazette, sample issue</b><span><i class="k alert"></i>Alert<i class="k review"></i>To review, different goods</span></div><ul id="notices"></ul><i class="beam" aria-hidden="true"></i></div>
+  </div>
+  <p class="small">The names are invented. The scores are out of 100 and were calculated by the Publication Watch engine itself. <button class="still" id="still" type="button" aria-pressed="false">Pause motion</button></p>
  </div>
 </div>
 
 <main>
-<section class="watch" id="watch"><div class="wrap">
- <div class="lead">
-  <h2>Publication Watch reads the gazette before a mark slips past you</h2>
-  <p>The watching program beside IP Agent. It compares every published mark with your clients’ marks: the name, the sound, the meaning and the logo. Pick a mark and watch it work.</p>
-  <p class="why">The UAE has published trademarks every working day since 7 December 2026, and you still have 30 days to oppose.</p>
- </div>
- <div class="desk">
-  <div class="ours"><h3>Your client’s mark</h3><div id="marks" role="group" aria-label="Pick a mark"></div>
-   <p id="tally" aria-live="polite"></p></div>
-  <div class="gazette" id="gazette"><div class="head"><b>Trademark gazette, sample issue</b><span>30 marks</span></div><ul id="notices"></ul><i class="beam" aria-hidden="true"></i></div>
- </div>
- <p class="small">The names are invented. The scores and decisions were calculated by the Publication Watch engine itself.</p>
- <div class="facts">
-  <div><h3>It reads the words inside a picture</h3><p>In our test on Qatar gazette B-348 it tied all 299 pictures to their notices and read words in 276 of them.</p></div>
-  <div><h3>It notices look-alike logos</h3><p>Even when a logo is mirrored or in black and white. A similar idea drawn differently is left to you.</p></div>
-  <div><h3>It learns from your decisions</h3><p>Each result you accept or dismiss trains it on how your firm works, on your own computer.</p></div>
- </div>
- <p class="status">Publication Watch is in development now. We show the current version on request. <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20Publication%20Watch">Ask for a demo</a></p>
+<section class="proof"><div class="wrap">
+ <div class="real"><svg viewBox="0 0 227 127" role="img" aria-label="299 pictures, 276 of them with words the engine read"><rect x="0" y="0" width="7" height="7" rx="1"/><rect x="10" y="0" width="7" height="7" rx="1"/><rect x="20" y="0" width="7" height="7" rx="1"/><rect x="30" y="0" width="7" height="7" rx="1"/><rect x="40" y="0" width="7" height="7" rx="1"/><rect x="50" y="0" width="7" height="7" rx="1"/><rect x="60" y="0" width="7" height="7" rx="1"/><rect x="70" y="0" width="7" height="7" rx="1"/><rect x="80" y="0" width="7" height="7" rx="1"/><rect x="90" y="0" width="7" height="7" rx="1"/><rect x="100" y="0" width="7" height="7" rx="1"/><rect x="110" y="0" width="7" height="7" rx="1"/><rect x="120" y="0" width="7" height="7" rx="1"/><rect x="130" y="0" width="7" height="7" rx="1"/><rect x="140" y="0" width="7" height="7" rx="1"/><rect x="150" y="0" width="7" height="7" rx="1"/><rect x="160" y="0" width="7" height="7" rx="1"/><rect x="170" y="0" width="7" height="7" rx="1"/><rect x="180" y="0" width="7" height="7" rx="1"/><rect x="190" y="0" width="7" height="7" rx="1"/><rect x="200" y="0" width="7" height="7" rx="1"/><rect x="210" y="0" width="7" height="7" rx="1"/><rect x="220" y="0" width="7" height="7" rx="1"/><rect x="0" y="10" width="7" height="7" rx="1"/><rect x="10" y="10" width="7" height="7" rx="1"/><rect x="20" y="10" width="7" height="7" rx="1"/><rect x="30" y="10" width="7" height="7" rx="1"/><rect x="40" y="10" width="7" height="7" rx="1"/><rect x="50" y="10" width="7" height="7" rx="1"/><rect x="60" y="10" width="7" height="7" rx="1"/><rect x="70" y="10" width="7" height="7" rx="1"/><rect x="80" y="10" width="7" height="7" rx="1"/><rect x="90" y="10" width="7" height="7" rx="1"/><rect x="100" y="10" width="7" height="7" rx="1"/><rect x="110" y="10" width="7" height="7" rx="1"/><rect x="120" y="10" width="7" height="7" rx="1"/><rect x="130" y="10" width="7" height="7" rx="1"/><rect x="140" y="10" width="7" height="7" rx="1"/><rect x="150" y="10" width="7" height="7" rx="1"/><rect x="160" y="10" width="7" height="7" rx="1"/><rect x="170" y="10" width="7" height="7" rx="1"/><rect x="180" y="10" width="7" height="7" rx="1"/><rect x="190" y="10" width="7" height="7" rx="1"/><rect x="200" y="10" width="7" height="7" rx="1"/><rect x="210" y="10" width="7" height="7" rx="1"/><rect x="220" y="10" width="7" height="7" rx="1"/><rect x="0" y="20" width="7" height="7" rx="1"/><rect x="10" y="20" width="7" height="7" rx="1"/><rect x="20" y="20" width="7" height="7" rx="1"/><rect x="30" y="20" width="7" height="7" rx="1"/><rect x="40" y="20" width="7" height="7" rx="1"/><rect x="50" y="20" width="7" height="7" rx="1"/><rect x="60" y="20" width="7" height="7" rx="1"/><rect x="70" y="20" width="7" height="7" rx="1"/><rect x="80" y="20" width="7" height="7" rx="1"/><rect x="90" y="20" width="7" height="7" rx="1"/><rect x="100" y="20" width="7" height="7" rx="1"/><rect x="110" y="20" width="7" height="7" rx="1"/><rect x="120" y="20" width="7" height="7" rx="1"/><rect x="130" y="20" width="7" height="7" rx="1"/><rect x="140" y="20" width="7" height="7" rx="1"/><rect x="150" y="20" width="7" height="7" rx="1"/><rect x="160" y="20" width="7" height="7" rx="1"/><rect x="170" y="20" width="7" height="7" rx="1"/><rect x="180" y="20" width="7" height="7" rx="1"/><rect x="190" y="20" width="7" height="7" rx="1"/><rect x="200" y="20" width="7" height="7" rx="1"/><rect x="210" y="20" width="7" height="7" rx="1"/><rect x="220" y="20" width="7" height="7" rx="1"/><rect x="0" y="30" width="7" height="7" rx="1"/><rect x="10" y="30" width="7" height="7" rx="1"/><rect x="20" y="30" width="7" height="7" rx="1"/><rect x="30" y="30" width="7" height="7" rx="1"/><rect x="40" y="30" width="7" height="7" rx="1"/><rect x="50" y="30" width="7" height="7" rx="1"/><rect x="60" y="30" width="7" height="7" rx="1"/><rect x="70" y="30" width="7" height="7" rx="1"/><rect x="80" y="30" width="7" height="7" rx="1"/><rect x="90" y="30" width="7" height="7" rx="1"/><rect x="100" y="30" width="7" height="7" rx="1"/><rect x="110" y="30" width="7" height="7" rx="1"/><rect x="120" y="30" width="7" height="7" rx="1"/><rect x="130" y="30" width="7" height="7" rx="1"/><rect x="140" y="30" width="7" height="7" rx="1"/><rect x="150" y="30" width="7" height="7" rx="1"/><rect x="160" y="30" width="7" height="7" rx="1"/><rect x="170" y="30" width="7" height="7" rx="1"/><rect x="180" y="30" width="7" height="7" rx="1"/><rect x="190" y="30" width="7" height="7" rx="1"/><rect x="200" y="30" width="7" height="7" rx="1"/><rect x="210" y="30" width="7" height="7" rx="1"/><rect x="220" y="30" width="7" height="7" rx="1"/><rect x="0" y="40" width="7" height="7" rx="1"/><rect x="10" y="40" width="7" height="7" rx="1"/><rect x="20" y="40" width="7" height="7" rx="1"/><rect x="30" y="40" width="7" height="7" rx="1"/><rect x="40" y="40" width="7" height="7" rx="1"/><rect x="50" y="40" width="7" height="7" rx="1"/><rect x="60" y="40" width="7" height="7" rx="1"/><rect x="70" y="40" width="7" height="7" rx="1"/><rect x="80" y="40" width="7" height="7" rx="1"/><rect x="90" y="40" width="7" height="7" rx="1"/><rect x="100" y="40" width="7" height="7" rx="1"/><rect x="110" y="40" width="7" height="7" rx="1"/><rect x="120" y="40" width="7" height="7" rx="1"/><rect x="130" y="40" width="7" height="7" rx="1"/><rect x="140" y="40" width="7" height="7" rx="1"/><rect x="150" y="40" width="7" height="7" rx="1"/><rect x="160" y="40" width="7" height="7" rx="1"/><rect x="170" y="40" width="7" height="7" rx="1"/><rect x="180" y="40" width="7" height="7" rx="1"/><rect x="190" y="40" width="7" height="7" rx="1"/><rect x="200" y="40" width="7" height="7" rx="1"/><rect x="210" y="40" width="7" height="7" rx="1"/><rect x="220" y="40" width="7" height="7" rx="1"/><rect x="0" y="50" width="7" height="7" rx="1"/><rect x="10" y="50" width="7" height="7" rx="1"/><rect x="20" y="50" width="7" height="7" rx="1"/><rect x="30" y="50" width="7" height="7" rx="1"/><rect x="40" y="50" width="7" height="7" rx="1"/><rect x="50" y="50" width="7" height="7" rx="1"/><rect x="60" y="50" width="7" height="7" rx="1"/><rect x="70" y="50" width="7" height="7" rx="1"/><rect x="80" y="50" width="7" height="7" rx="1"/><rect x="90" y="50" width="7" height="7" rx="1"/><rect x="100" y="50" width="7" height="7" rx="1"/><rect x="110" y="50" width="7" height="7" rx="1"/><rect x="120" y="50" width="7" height="7" rx="1"/><rect x="130" y="50" width="7" height="7" rx="1"/><rect x="140" y="50" width="7" height="7" rx="1"/><rect x="150" y="50" width="7" height="7" rx="1"/><rect x="160" y="50" width="7" height="7" rx="1"/><rect x="170" y="50" width="7" height="7" rx="1"/><rect x="180" y="50" width="7" height="7" rx="1"/><rect x="190" y="50" width="7" height="7" rx="1"/><rect x="200" y="50" width="7" height="7" rx="1"/><rect x="210" y="50" width="7" height="7" rx="1"/><rect x="220" y="50" width="7" height="7" rx="1"/><rect x="0" y="60" width="7" height="7" rx="1"/><rect x="10" y="60" width="7" height="7" rx="1"/><rect x="20" y="60" width="7" height="7" rx="1"/><rect x="30" y="60" width="7" height="7" rx="1"/><rect x="40" y="60" width="7" height="7" rx="1"/><rect x="50" y="60" width="7" height="7" rx="1"/><rect x="60" y="60" width="7" height="7" rx="1"/><rect x="70" y="60" width="7" height="7" rx="1"/><rect x="80" y="60" width="7" height="7" rx="1"/><rect x="90" y="60" width="7" height="7" rx="1"/><rect x="100" y="60" width="7" height="7" rx="1"/><rect x="110" y="60" width="7" height="7" rx="1"/><rect x="120" y="60" width="7" height="7" rx="1"/><rect x="130" y="60" width="7" height="7" rx="1"/><rect x="140" y="60" width="7" height="7" rx="1"/><rect x="150" y="60" width="7" height="7" rx="1"/><rect x="160" y="60" width="7" height="7" rx="1"/><rect x="170" y="60" width="7" height="7" rx="1"/><rect x="180" y="60" width="7" height="7" rx="1"/><rect x="190" y="60" width="7" height="7" rx="1"/><rect x="200" y="60" width="7" height="7" rx="1"/><rect x="210" y="60" width="7" height="7" rx="1"/><rect x="220" y="60" width="7" height="7" rx="1"/><rect x="0" y="70" width="7" height="7" rx="1"/><rect x="10" y="70" width="7" height="7" rx="1"/><rect x="20" y="70" width="7" height="7" rx="1"/><rect x="30" y="70" width="7" height="7" rx="1"/><rect x="40" y="70" width="7" height="7" rx="1"/><rect x="50" y="70" width="7" height="7" rx="1"/><rect x="60" y="70" width="7" height="7" rx="1"/><rect x="70" y="70" width="7" height="7" rx="1"/><rect x="80" y="70" width="7" height="7" rx="1"/><rect x="90" y="70" width="7" height="7" rx="1"/><rect x="100" y="70" width="7" height="7" rx="1"/><rect x="110" y="70" width="7" height="7" rx="1"/><rect x="120" y="70" width="7" height="7" rx="1"/><rect x="130" y="70" width="7" height="7" rx="1"/><rect x="140" y="70" width="7" height="7" rx="1"/><rect x="150" y="70" width="7" height="7" rx="1"/><rect x="160" y="70" width="7" height="7" rx="1"/><rect x="170" y="70" width="7" height="7" rx="1"/><rect x="180" y="70" width="7" height="7" rx="1"/><rect x="190" y="70" width="7" height="7" rx="1"/><rect x="200" y="70" width="7" height="7" rx="1"/><rect x="210" y="70" width="7" height="7" rx="1"/><rect x="220" y="70" width="7" height="7" rx="1"/><rect x="0" y="80" width="7" height="7" rx="1"/><rect x="10" y="80" width="7" height="7" rx="1"/><rect x="20" y="80" width="7" height="7" rx="1"/><rect x="30" y="80" width="7" height="7" rx="1"/><rect x="40" y="80" width="7" height="7" rx="1"/><rect x="50" y="80" width="7" height="7" rx="1"/><rect x="60" y="80" width="7" height="7" rx="1"/><rect x="70" y="80" width="7" height="7" rx="1"/><rect x="80" y="80" width="7" height="7" rx="1"/><rect x="90" y="80" width="7" height="7" rx="1"/><rect x="100" y="80" width="7" height="7" rx="1"/><rect x="110" y="80" width="7" height="7" rx="1"/><rect x="120" y="80" width="7" height="7" rx="1"/><rect x="130" y="80" width="7" height="7" rx="1"/><rect x="140" y="80" width="7" height="7" rx="1"/><rect x="150" y="80" width="7" height="7" rx="1"/><rect x="160" y="80" width="7" height="7" rx="1"/><rect x="170" y="80" width="7" height="7" rx="1"/><rect x="180" y="80" width="7" height="7" rx="1"/><rect x="190" y="80" width="7" height="7" rx="1"/><rect x="200" y="80" width="7" height="7" rx="1"/><rect x="210" y="80" width="7" height="7" rx="1"/><rect x="220" y="80" width="7" height="7" rx="1"/><rect x="0" y="90" width="7" height="7" rx="1"/><rect x="10" y="90" width="7" height="7" rx="1"/><rect x="20" y="90" width="7" height="7" rx="1"/><rect x="30" y="90" width="7" height="7" rx="1"/><rect x="40" y="90" width="7" height="7" rx="1"/><rect x="50" y="90" width="7" height="7" rx="1"/><rect x="60" y="90" width="7" height="7" rx="1"/><rect x="70" y="90" width="7" height="7" rx="1"/><rect x="80" y="90" width="7" height="7" rx="1"/><rect x="90" y="90" width="7" height="7" rx="1"/><rect x="100" y="90" width="7" height="7" rx="1"/><rect x="110" y="90" width="7" height="7" rx="1"/><rect x="120" y="90" width="7" height="7" rx="1"/><rect x="130" y="90" width="7" height="7" rx="1"/><rect x="140" y="90" width="7" height="7" rx="1"/><rect x="150" y="90" width="7" height="7" rx="1"/><rect x="160" y="90" width="7" height="7" rx="1"/><rect x="170" y="90" width="7" height="7" rx="1"/><rect x="180" y="90" width="7" height="7" rx="1"/><rect x="190" y="90" width="7" height="7" rx="1"/><rect x="200" y="90" width="7" height="7" rx="1"/><rect x="210" y="90" width="7" height="7" rx="1"/><rect x="220" y="90" width="7" height="7" rx="1"/><rect x="0" y="100" width="7" height="7" rx="1"/><rect x="10" y="100" width="7" height="7" rx="1"/><rect x="20" y="100" width="7" height="7" rx="1"/><rect x="30" y="100" width="7" height="7" rx="1"/><rect x="40" y="100" width="7" height="7" rx="1"/><rect x="50" y="100" width="7" height="7" rx="1"/><rect x="60" y="100" width="7" height="7" rx="1"/><rect x="70" y="100" width="7" height="7" rx="1"/><rect x="80" y="100" width="7" height="7" rx="1"/><rect x="90" y="100" width="7" height="7" rx="1"/><rect x="100" y="100" width="7" height="7" rx="1"/><rect x="110" y="100" width="7" height="7" rx="1"/><rect x="120" y="100" width="7" height="7" rx="1"/><rect x="130" y="100" width="7" height="7" rx="1"/><rect x="140" y="100" width="7" height="7" rx="1"/><rect x="150" y="100" width="7" height="7" rx="1"/><rect x="160" y="100" width="7" height="7" rx="1"/><rect x="170" y="100" width="7" height="7" rx="1"/><rect x="180" y="100" width="7" height="7" rx="1"/><rect x="190" y="100" width="7" height="7" rx="1"/><rect x="200" y="100" width="7" height="7" rx="1"/><rect x="210" y="100" width="7" height="7" rx="1"/><rect x="220" y="100" width="7" height="7" rx="1"/><rect x="0" y="110" width="7" height="7" rx="1"/><rect x="10" y="110" width="7" height="7" rx="1"/><rect x="20" y="110" width="7" height="7" rx="1"/><rect x="30" y="110" width="7" height="7" rx="1"/><rect x="40" y="110" width="7" height="7" rx="1"/><rect x="50" y="110" width="7" height="7" rx="1"/><rect x="60" y="110" width="7" height="7" rx="1"/><rect x="70" y="110" width="7" height="7" rx="1"/><rect x="80" y="110" width="7" height="7" rx="1"/><rect x="90" y="110" width="7" height="7" rx="1"/><rect x="100" y="110" width="7" height="7" rx="1"/><rect x="110" y="110" width="7" height="7" rx="1"/><rect x="120" y="110" width="7" height="7" rx="1"/><rect x="130" y="110" width="7" height="7" rx="1"/><rect x="140" y="110" width="7" height="7" rx="1"/><rect x="150" y="110" width="7" height="7" rx="1"/><rect x="160" y="110" width="7" height="7" rx="1"/><rect x="170" y="110" width="7" height="7" rx="1"/><rect x="180" y="110" width="7" height="7" rx="1"/><rect x="190" y="110" width="7" height="7" rx="1"/><rect x="200" y="110" width="7" height="7" rx="1"/><rect x="210" y="110" width="7" height="7" rx="1"/><rect x="220" y="110" width="7" height="7" rx="1"/><rect x="0" y="120" width="7" height="7" rx="1" class="dim"/><rect x="10" y="120" width="7" height="7" rx="1" class="dim"/><rect x="20" y="120" width="7" height="7" rx="1" class="dim"/><rect x="30" y="120" width="7" height="7" rx="1" class="dim"/><rect x="40" y="120" width="7" height="7" rx="1" class="dim"/><rect x="50" y="120" width="7" height="7" rx="1" class="dim"/><rect x="60" y="120" width="7" height="7" rx="1" class="dim"/><rect x="70" y="120" width="7" height="7" rx="1" class="dim"/><rect x="80" y="120" width="7" height="7" rx="1" class="dim"/><rect x="90" y="120" width="7" height="7" rx="1" class="dim"/><rect x="100" y="120" width="7" height="7" rx="1" class="dim"/><rect x="110" y="120" width="7" height="7" rx="1" class="dim"/><rect x="120" y="120" width="7" height="7" rx="1" class="dim"/><rect x="130" y="120" width="7" height="7" rx="1" class="dim"/><rect x="140" y="120" width="7" height="7" rx="1" class="dim"/><rect x="150" y="120" width="7" height="7" rx="1" class="dim"/><rect x="160" y="120" width="7" height="7" rx="1" class="dim"/><rect x="170" y="120" width="7" height="7" rx="1" class="dim"/><rect x="180" y="120" width="7" height="7" rx="1" class="dim"/><rect x="190" y="120" width="7" height="7" rx="1" class="dim"/><rect x="200" y="120" width="7" height="7" rx="1" class="dim"/><rect x="210" y="120" width="7" height="7" rx="1" class="dim"/><rect x="220" y="120" width="7" height="7" rx="1" class="dim"/></svg>
+ <div><h2>Tested on a real gazette: Qatar B-348</h2>
+  <p><b>276</b> pictures had their words read from inside the image, out of 299. All 299 were tied to their notices.</p></div></div>
+</div></section>
+
+<section class="catch paper" id="watch"><div class="wrap">
+ <div class="lead"><h2>It sees what a plain name search misses</h2>
+  <p>It runs on your office’s computer, so your clients’ marks never leave it. Two different drawings of a similar idea are left to your judgement.</p></div>
+ <ul class="pairs"><li class="top"><i>Your client’s mark</i><i>In the gazette</i></li><li><span>The same name in another alphabet</span><b lang="en" dir="ltr">VELTORA</b><b lang="ar" dir="rtl">فيلتورا</b></li><li><span>A word that sounds the same</span><b lang="en" dir="ltr">VELTORA</b><b lang="en" dir="ltr">FELTORA</b></li><li><span>One letter changed</span><b lang="en" dir="ltr">GOLDEN SUN</b><b lang="en" dir="ltr">GOLDAN SUN</b></li><li><span>The same meaning in another language</span><b lang="en" dir="ltr">GOLDEN SUN</b><b lang="ar" dir="rtl">الشمس الذهبية</b></li><li><span>A logo mirrored or in black and white</span><b><img src="assets/falcon-color.png" width="476" height="480" alt="A logo"></b><b><img class="flip" src="assets/falcon-color.png" width="476" height="480" alt="The same logo mirrored, without colour"></b></li></ul>
+ <p class="learn"><b>Coming soon: it learns from your decisions</b> Each result you accept or dismiss trains it on how your firm works.</p>
 </div></section>
 
 <section class="names" id="names"><div class="stage">
@@ -76,76 +78,80 @@
  </div>
 </div></section>
 
+<section class="people paper" id="people"><div class="wrap">
+ <h2>More than 25 years of trademark work stand behind the engine</h2>
+ <div class="two">
+  <div><h3 dir="ltr">Mahdi Aboelseoud</h3><p class="role">Co-founder <a href="https://www.linkedin.com/in/mahdi-aboelseoud-61a393394" dir="ltr">LinkedIn</a></p>
+   <p>Former Trademark Expert at the UAE Ministry of Economy &amp; Tourism, 2009 to 2022, and a trademark examiner in Egypt before that. Built the trademark procedures and legal side of the program and trained its AI.</p></div>
+  <div><h3 dir="ltr">Mohamed Mahdi</h3><p class="role">Founder</p>
+   <p>Designed and developed Publication Watch and IP&nbsp;Agent.</p></div>
+ </div>
+</div></section>
+
+<section class="price paper" id="price"><div class="wrap">
+ <div class="lead"><h2>Publication&nbsp;Watch by the year</h2>
+  <p>An engine in its own right. Take it alone or beside IP&nbsp;Agent. The price follows the number of client marks it watches.</p></div>
+ 
+ <table><thead><tr><th scope="col">Up to 1,000 marks</th><th scope="col">Up to 2,000 marks</th><th scope="col">Up to 4,000 marks</th></tr></thead><tbody><tr><td dir="ltr">$500</td><td dir="ltr">$1,000</td><td dir="ltr">$1,500</td></tr></tbody></table>
+ <p class="small">In US dollars a year.</p>
+ <p class="phase">Publication Watch is in development now. We show the current version on request.</p>
+ <div class="after"><a class="pill" href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20a%20Publication%20Watch%20subscription">Ask about a subscription</a>
+  <div><h3>Daily gazette follow-up</h3><p>The UAE has published trademarks every working day since 7 December 2026, with 30 days to oppose. Offices that follow countries like it have a separate subscription. <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20daily%20gazette%20follow-up">Ask for the price</a></p></div></div>
+</div></section>
+
 <section class="agent" id="ip-agent"><div class="wrap">
  <div class="lead">
-  <h2>IP Agent runs the whole office</h2><p>A trademark management system: clients, filings, renewals, oppositions and payments, in Arabic and English.</p></div>
+  <h2>IP&nbsp;Agent runs the whole office</h2><p>A trademark management system: clients, filings, renewals, oppositions and payments, in Arabic and English.</p></div>
  <div class="screens">
   <img class="s1" src="assets/client-en.webp" width="1400" height="465" loading="lazy" alt="A client page in IP Agent with a table of marks">
   <img class="s2" src="assets/alerts-en.webp" width="1400" height="373" loading="lazy" alt="Ten deadline lists in IP Agent">
  </div>
  <p class="small">Screens from the program itself, with sample data.</p>
+ <dl class="feats"><div><dt>One page for each client</dt><dd>Marks in every country, deadlines and payments, and a Word report to send.</dd></div><div><dt>Ten deadline lists</dt><dd>Renewals, fees, replies and appeals, also in Outlook or a phone calendar.</dd></div><div><dt>Certificates and letters</dt><dd>It files UAE certificates, prepares their translation, and fills eight Word letters.</dd></div><div><dt>On your office server</dt><dd>One computer in the office, the rest in a browser, and a backup every day.</dd></div></dl>
  <div class="split">
   <form class="calc" id="calc"><h3>Find the last day to oppose</h3>
-   <label for="land">Gazette country</label>
-   <select id="land"><option value="60">Egypt</option><option value="30">United Arab Emirates</option><option value="60">Saudi Arabia</option><option value="60">Qatar</option><option value="60">Kuwait</option><option value="60">Oman</option><option value="60">Bahrain</option><option value="3m">Jordan</option></select>
-   <label for="day">Publication date</label><input id="day" type="date">
+   <div><label for="land">Gazette country</label>
+   <select id="land"><option value="30">United Arab Emirates</option><option value="60">Saudi Arabia</option><option value="60">Qatar</option><option value="60">Kuwait</option><option value="60">Oman</option><option value="60">Bahrain</option><option value="3m">Jordan</option><option value="60">Egypt</option></select></div>
+   <div><label for="day">Publication date</label><input id="day" type="date"></div>
    <output id="due" for="land day"></output><i class="left" aria-hidden="true"><b></b></i>
-   <p class="small">Uses the periods set in IP Agent. Confirm the date with the office before you rely on it.</p></form>
-  <dl><div><dt>One page for each client</dt><dd>Marks in every country, deadlines and payments, and a Word report to send.</dd></div><div><dt>Ten deadline lists</dt><dd>Renewals, fees, replies and appeals, also in Outlook or a phone calendar.</dd></div><div><dt>Certificates and letters</dt><dd>It files UAE certificates, prepares their translation, and fills eight Word letters.</dd></div><div><dt>On your office server</dt><dd>One computer in the office, the rest in a browser, and a backup every day.</dd></div></dl>
+   <p class="small">Uses the periods set in IP&nbsp;Agent. Confirm the date with the office before you rely on it.</p></form>
+  <figure class="film"><video controls muted playsinline preload="none" width="1280" height="720" poster="assets/film-en.webp" src="assets/film-en.mp4"></video><figcaption>From the IP&nbsp;Agent promo video <button id="sound" type="button" aria-pressed="false">Turn sound on</button></figcaption></figure>
  </div>
- <details class="more"><summary>More about IP Agent</summary><ul><li><b>Search</b> By Arabic or English name, number, status, class or country, with results in Excel or PDF.</li><li><b>Reply times</b> Counted by country: 30 days in the UAE, 90 in Jordan and 60 elsewhere.</li><li><b>Renewals</b> The alert starts six months before a mark expires.</li><li><b>Many marks at once</b> Add one action to all of them, review it before saving, and undo it later.</li><li><b>Your current records</b> They come in from Excel, and the program finds duplicate numbers and missing dates.</li><li><b>Protection</b> Permissions for each user, a virus scan for files, and an encrypted copy off the server.</li></ul></details>
- <figure class="film"><video controls muted playsinline preload="none" width="1280" height="720" poster="assets/film-en.webp" src="assets/film-en.mp4"></video><button class="pill" id="sound" type="button" aria-pressed="false">Turn sound on</button><figcaption>From the IP Agent promo video</figcaption></figure>
+ <details class="more"><summary>More about IP&nbsp;Agent</summary><ul><li><b>Search</b> By Arabic or English name, number, status, class or country, with results in Excel or PDF.</li><li><b>Reply times</b> Counted by country: 30 days in the UAE, 90 in Jordan and 60 elsewhere.</li><li><b>Renewals</b> The alert starts six months before a mark expires.</li><li><b>Many marks at once</b> Add one action to all of them, review it before saving, and undo it later.</li><li><b>Your current records</b> They come in from Excel, and the program finds duplicate numbers and missing dates.</li><li><b>Protection</b> Permissions for each user, a virus scan for files, and an encrypted copy off the server.</li></ul></details>
 </div></section>
 
-<section class="price" id="price"><div class="wrap">
- <div><h2>IP Agent by the year</h2>
-  <p>The price follows the number of marks in your office. It includes setup, staff training and every new version of IP Agent.</p><p>Trademark consulting from our co-founder comes with it.</p>
-  <a class="pill" href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20the%20IP%20Agent%20yearly%20subscription">Ask about a subscription</a></div>
- <div><ul><li><span>Up to 500 marks</span><b dir="ltr">$500</b></li><li><span>Up to 1,000 marks</span><b dir="ltr">$1,000</b></li><li><span>Up to 2,000 marks</span><b dir="ltr">$1,500</b></li></ul><p class="small">In US dollars a year.</p>
-  <p class="own">More than 2,000 marks? <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20IP%20Agent">Contact us</a></p></div>
- <div class="extras">
-  <div><h3>Daily gazette follow-up</h3><p>A separate subscription for offices that follow countries publishing every working day, like the UAE. It relies on Publication Watch, which is still in development. <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20daily%20gazette%20follow-up">Ask for the price</a></p></div>
-  <div><h3>For large offices</h3><b>About $10,000, travel included</b><p>Your office owns its own copy of the program, for its own use, with a 5-year contract. All rights to the program stay with Saqzel, and the contract bars reverse engineering and resale. We install it ourselves on your office’s machines so your data stays confidential, train the AI on your work, and automate more of your repeated tasks. <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20the%20offer%20for%20large%20offices">Ask about this offer</a></p></div>
- </div>
+<section class="price second" id="ip-price"><div class="wrap">
+ <div class="lead"><h2>IP&nbsp;Agent by the year</h2>
+  <p>Setup, staff training and every new version are included, with trademark consulting from our co-founder.</p></div>
+ <table><thead><tr><th scope="col">Up to 500 marks</th><th scope="col">Up to 1,000 marks</th><th scope="col">Up to 2,000 marks</th></tr></thead><tbody><tr><td dir="ltr">$500</td><td dir="ltr">$1,000</td><td dir="ltr">$1,500</td></tr></tbody></table>
+ <p class="small">In US dollars a year. More than 2,000 marks? <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20IP%20Agent%20for%20more%20than%202%2C000%20marks">Contact us</a></p>
+ <div class="after"><a class="pill" href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20the%20IP%20Agent%20yearly%20subscription">Ask about a subscription</a>
+  <details class="big"><summary><span>For large offices: a copy your office owns</span><b>About $10,000, travel included</b></summary>
+   <p>Your office owns its own copy of the program, for its own use, with a 5-year contract. We install it ourselves on your office’s machines so your data stays confidential, train the AI on your work, and automate more of your repeated tasks. All rights to the program stay with Saqzel, and the contract bars reverse engineering and resale. <a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20the%20offer%20for%20large%20offices">Ask about this offer</a></p></details></div>
 </div></section>
 
 <section class="services" id="services"><div class="wrap">
- <div class="lead"><h2>Whatever you need AI for</h2>
- <p>These are starting points, not limits. Where we have built it before, its name is next to it.</p></div>
- <ul class="list">
-   <li class="built"><h3>Reading documents and pictures</h3><p>From a PDF or a picture with Arabic and English words to a clean table of data.</p><span>Built: Publication Watch</span></li>
-   <li class="built"><h3>Search and matching across both languages</h3><p>Type a name in one language and find it in the other, or with a spelling mistake.</p><span>Built: Publication Watch and IP Agent</span></li>
-   <li class="built"><h3>A management system for your company</h3><p>Clients, deadlines, reports and letters in one place, shaped around your work.</p><span>Built: IP Agent</span></li>
-   <li class="built"><h3>Automating repeated work</h3><p>Letters, reports and backups you used to do by hand are prepared for you.</p><span>Built: IP Agent</span></li>
-   <li class="built"><h3>AI that stays inside your company</h3><p>The models run on your own machines, so client data does not leave.</p><span>Built: Publication Watch</span></li>
-   <li class="built"><h3>Promo videos and ad design</h3><p>Short ads in Arabic and English, for phones and wide screens.</p><span>Built: the IP Agent video</span></li>
-   <li class="offer"><h3>A customer service chatbot</h3><p>It answers customers on your website or WhatsApp, and passes the hard questions to your team.</p><span>A service we offer</span></li>
-   <li class="offer"><h3>An Arabic voice assistant</h3><p>It hears people the way they speak, then answers them or takes their request.</p><span>A service we offer</span></li>
-   <li class="offer"><h3>An assistant that answers from your files</h3><p>Ask about a contract, a policy or an old order. It answers and opens the source.</p><span>A service we offer</span></li>
-   <li class="offer"><h3>Connecting AI to the systems you have</h3><p>We add it to the programs you already use instead of replacing them.</p><span>A service we offer</span></li>
- </ul>
- <a class="other" href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20">Your idea is not here? Tell us about it</a>
+ <div class="lead"><h2>We build for your company too</h2>
+ <p>Saqzel is a company from Egypt that builds AI systems and services for businesses in any field.</p></div>
+ <h3>Built before, in Publication Watch and IP&nbsp;Agent</h3><ul><li><h4>Reading documents and pictures</h4><p>From a PDF or a picture to a clean table of data.</p></li><li><h4>Search and matching across both languages</h4><p>Type a name in one language and find it in the other.</p></li><li><h4>A management system for your company</h4><p>Clients, deadlines, reports and letters in one place.</p></li><li><h4>Automating repeated work</h4><p>Letters, reports and backups prepared for you.</p></li><li><h4>AI that stays inside your company</h4><p>The models run on your own machines, so client data does not leave.</p></li><li><h4>Promo videos and ad design</h4><p>Short ads in Arabic and English.</p></li></ul>
+ <h3>Also on offer</h3><ul><li><h4>A customer service chatbot</h4><p>It answers on your website or WhatsApp and passes the hard questions to your team.</p></li><li><h4>An Arabic voice assistant</h4><p>It hears people the way they speak and takes their request.</p></li><li><h4>An assistant that answers from your files</h4><p>Ask about a contract or an old order, and it opens the source.</p></li><li><h4>Connecting AI to the systems you have</h4><p>We add it to the programs you use instead of replacing them.</p></li></ul>
+ <ol><li><b>You tell us the problem</b> A WhatsApp message is enough.</li><li><b>We try it on a sample</b> You see a result before we build the whole system.</li><li><b>We build and hand over</b> It runs at your place, and we show your team how to use it.</li></ol>
+ <a class="pill" href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20a%20service%20for%20my%20company">Tell us your idea</a>
 </div></section>
 
-<section class="way"><div class="wrap">
- <h2>How we start</h2>
- <ol><li><h3>You tell us the problem</h3><p>A WhatsApp message is enough. We ask how the work runs today.</p></li>
- <li><h3>We try it on a sample</h3><p>A small part of your work, so you see a result before we build the whole system.</p></li>
- <li><h3>We build and hand over</h3><p>A program that runs at your place, and your team shown how to use it.</p></li></ol>
-</div></section>
-<section class="faq" id="faq"><div class="wrap"><h2>Common questions</h2><div><details><summary>Where does our office’s data stay?</summary><p>On one computer in your office. The other computers open IP Agent in a browser.</p></details><details><summary>Can we bring our records in from Excel?</summary><p>Yes, records and logos. You can take them out to Excel again whenever you want.</p></details><details><summary>Does it work in Arabic and English?</summary><p>Yes. The interface is in both, and each mark keeps its Arabic and English names, so search finds it by either.</p></details><details><summary>How are opposition dates counted?</summary><p>30 days in the UAE, 3 months in Jordan, and 60 days in Saudi Arabia, Qatar, Kuwait, Oman, Bahrain and Egypt. Always confirm the date with the office.</p></details><details><summary>What if the server computer fails?</summary><p>The program backs up every day. It can also keep an encrypted copy off that computer and test a restore every month.</p></details><details><summary>Is Publication Watch ready?</summary><p>It is still in development. We show the current version on request.</p></details></div></div></section>
+<section class="faq paper" id="faq"><div class="wrap"><h2>Common questions</h2><div><details><summary>Is Publication Watch ready?</summary><p>Reading and comparing work, and the engine calculated the results at the top of this page itself. The last parts of the program are still being completed. We show you the current version before you subscribe.</p></details><details><summary>Where does our office’s data stay?</summary><p>On your office’s machines. Publication Watch runs on your own computer. IP&nbsp;Agent runs on one computer in the office, and the others open it in a browser.</p></details><details><summary>Can we bring our records in from Excel?</summary><p>Yes, records and logos come into IP&nbsp;Agent. You can take them out to Excel again whenever you want.</p></details><details><summary>Does IP&nbsp;Agent work in Arabic and English?</summary><p>Yes. The interface is in both, and each mark keeps its Arabic and English names, so search finds it by either.</p></details><details><summary>How are opposition dates counted?</summary><p>30 days in the UAE, 3 months in Jordan, and 60 days in Saudi Arabia, Qatar, Kuwait, Oman, Bahrain and Egypt. Always confirm the date with the office.</p></details><details><summary>What if the server computer fails?</summary><p>IP&nbsp;Agent backs up every day. It can also keep an encrypted copy off that computer and test a restore every month.</p></details></div></div></section>
 </main>
 
 <div class="contact" id="contact">
  <canvas id="field3" aria-hidden="true"></canvas>
  <div class="wrap"><div id="area3"></div></div>
  <div class="wrap close">
-  <div><h2>Tell us what you want done for you</h2><p>Saqzel was founded by Mohamed Mahdi, who designed and developed IP Agent and Publication Watch.</p><p class="who"><b dir="ltr">Mahdi Aboelseoud</b>, co-founder <a href="https://www.linkedin.com/in/mahdi-aboelseoud-61a393394" dir="ltr">LinkedIn</a><br>Former Trademark Expert at the UAE Ministry of Economy &amp; Tourism, 2009 to 2022, and a trademark examiner in Egypt before that. More than 25 years in the field.<br>Built the trademark procedures and legal side of the program and trained its AI.</p></div>
-  <div class="ways"><a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20">WhatsApp<span dir="ltr">+20 10 9939 7603</span></a><a href="mailto:mohamed0mahdi02005@gmail.com">Email<span dir="ltr">mohamed0mahdi02005@gmail.com</span></a></div>
+  <h2>See it work on your clients’ marks</h2>
+  <div class="ways"><a href="https://wa.me/201099397603?text=Hello%2C%20I%20saw%20the%20Saqzel%20website%20and%20want%20to%20ask%20about%20a%20Publication%20Watch%20demo">WhatsApp<span dir="ltr">+20 10 9939 7603</span></a><a href="mailto:mohamed0mahdi02005@gmail.com">Email<span dir="ltr">mohamed0mahdi02005@gmail.com</span></a></div>
  </div>
  <footer class="wrap"><span dir="ltr">© 2026 Saqzel</span><a href="ar/index.html" lang="ar" dir="rtl">اقرأ الموقع بالعربية</a></footer>
 </div>
-<script src="assets/letters.js?v=14"></script>
-<script src="assets/site.js?v=14"></script>
+<script src="assets/letters.js?v=20"></script>
+<script src="assets/site.js?v=20"></script>
 </body>
 </html>
