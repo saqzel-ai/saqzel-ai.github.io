@@ -101,25 +101,25 @@ void main(){
   float s = sin(p*3.14159);
   vec2 d = b - a;
   vec2 q = mix(a, b, p) + vec2(-d.y, d.x)*s*(r.y - .5)*.42;
-  q += vec2(sin(time*.9 + r.z*40.), cos(time*.8 + r.w*40.))*(.8 + s*12.);
+  q += vec2(sin(time*.9 + r.z*40.), cos(time*.8 + r.w*40.))*(.35 + s*12.);
   q += tilt*(r.w - .35)*46.;
   float sweep = fract(time*.09)*(res.x + res.y*1.6) - res.y*.4;
   float lit = smoothstep(120., 0., abs(q.x + q.y*.45 - sweep));
-  q.y -= lit*5.*r.z;
+  q.y -= lit*2.*r.z;
   q += vec2(r.z - .5, r.w - .3)*scat*vec2(res.x*1.1, res.y*1.2);
   vec2 m = q - mouse.xy; float l = max(length(m), 1.);
   q += m/l*mouse.z*smoothstep(150., 0., l)*60.;
   gl_Position = vec4(q/res*vec2(2., -2.) + vec2(-1., 1.), 0., 1.);
   float big = pow(r.y, 3.);
   gl_PointSize = dpr*grain*(mix(1.7, 4.4, big) + lit*1.1)*(1. + s*.6);
-  col = mix(c0, c1, p)*(1. + lit*.45);
+  col = mix(c0, c1, p)*(1. + lit*.2);
   al = (1. - scat*.8)*mix(.78, 1., r.w);
 }`;
   const FRAG = `
 precision mediump float; varying vec3 col; varying float al;
 void main(){ float d = length(gl_PointCoord - .5)*2.; float k = smoothstep(1., .55, d)*al; if (k < .01) discard; gl_FragColor = vec4(min(col, 1.)*k, k); }`;
-  // Marker gold, leaf teal, coral, white, sky; then two quiet ones for the falcon's body and the dust.
-  const HUES = [[1, .82, .36], [.27, .9, .82], [1, .6, .5], [.97, 1, 1], [.55, .76, 1], [.5, .68, .8], [.3, .48, .6]];
+  // Neighbouring letters stay apart in quiet tones: white, mint, sky, white, green; then two for the dust and two for the falcon.
+  const HUES = [[.97, 1, 1], [.39, .86, .81], [.6, .78, .98], [.97, 1, 1], [.15, .73, .69], [.5, .68, .8], [.3, .48, .6], [.84, .89, .94], [.15, .73, .69]];
 
   class LetterField {
     constructor(canvas, area, { dust = 0, many = 26000, few = 9000 } = {}) {
@@ -297,7 +297,7 @@ void main(){ float d = length(gl_PointCoord - .5)*2.; float k = smoothstep(1., .
       return [sides[first], sides[second]];
     }
 
-    // The falcon from its own artwork: a bright outline, a quiet body and the teal leaf.
+    // The falcon from its own artwork, in the logo's own colours: white, and the green leaf.
     falcon(img) {
       const { x, y, w, h } = this.box, tall = Math.min(h, w * img.naturalHeight / img.naturalWidth), wide = tall * img.naturalWidth / img.naturalHeight, left = x + (w - wide) / 2, up = y + (h - tall) / 2, k = Math.min(1, 420 / tall), pad = this.pad;
       pad.width = Math.ceil(wide * k); pad.height = Math.ceil(tall * k);
@@ -308,18 +308,18 @@ void main(){ float d = length(gl_PointCoord - .5)*2.; float k = smoothstep(1., .
         const i = (py * W + px) * 4;
         return d[i + 3] < 140 ? 0 : d[i + 1] - d[i] > 70 ? 2 : 1;
       };
-      const rim = [[], [], []], body = [], leaf = [], edge = [];
+      const rim = [], body = [], leaf = [], edge = [];
       for (let yy = 0; yy < H; yy++) for (let xx = 0; xx < W; xx++) {
         const me = kind(xx, yy);
         if (!me) continue;
         const side = [[near, 0], [-near, 0], [0, near], [0, -near]].some(([i, j]) => kind(xx + i, yy + j) !== me), at = [left + (xx + Math.random()) / k, up + (yy + Math.random()) / k];
         if (me === 2) (side ? edge : leaf).push(...at);
-        else if (side) rim[Math.random() < .62 ? 0 : Math.random() < .6 ? 1 : 2].push(...at);
+        else if (side) rim.push(...at);
         else body.push(...at);
       }
       return [
-        { pts: body, hue: 5, weight: 40 }, { pts: rim[0], hue: 3, weight: 24 }, { pts: rim[1], hue: 1, weight: 9 }, { pts: rim[2], hue: 0, weight: 7 },
-        { pts: leaf, hue: 1, weight: 11 }, { pts: edge, hue: 3, weight: 3 },
+        { pts: body, hue: 7, weight: 46 }, { pts: rim, hue: 3, weight: 34 },
+        { pts: leaf, hue: 8, weight: 11 }, { pts: edge, hue: 8, weight: 4 },
       ];
     }
 

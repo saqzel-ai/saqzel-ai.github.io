@@ -12,11 +12,9 @@
     const art = new Image();
     art.src = document.querySelector(".wordmark img").src;
     await art.decode().catch(() => 0);
-    const sky = new LetterField($("field"), $("area"), { dust: .02, many: 30000, few: 9500 });
-    const settle = () => { sky.grain = Math.max(.5, Math.min(1.1, sky.box.h / 430)); sky.aim(sky.falcon(art)); };
+    const sky = new LetterField($("field"), $("area"), { dust: 0, many: 30000, few: 9500 });
+    const settle = () => { sky.grain = Math.max(.6, Math.min(1.6, sky.box.h / 200)); sky.aim(sky.falcon(art)); };
     if (sky.ok && art.naturalWidth) settle();
-    const leave = () => { if (!sky.ok || calm) return; const z = $("area").getBoundingClientRect(); sky.scat = Math.min(1, Math.max(0, (40 - z.top) / z.height - .25)); };
-    addEventListener("scroll", leave, { passive: true });
     $("still").addEventListener("click", () => {
       const off = !sky.paused;
       sky.paused = names.paused = end.paused = off;
@@ -25,7 +23,7 @@
     });
 
     /* Scrolling through this part turns each name into the other alphabet and back out into the next one. */
-    const stage = $("names"), names = new LetterField($("field2"), $("area2"), { dust: .015 });
+    const stage = $("names"), names = new LetterField($("field2"), $("area2"), { dust: 0 });
     let shapes = [], own = 0;
     const build = () => { shapes = names.pair(...say(["فيلتورا", "VELTORA"], ["VELTORA", "فيلتورا"])).map(g => names.lay(g)); };
     const turn = () => {
@@ -57,7 +55,7 @@
       flip();
     });
 
-    const end = new LetterField($("field3"), $("area3"), { dust: .015 });
+    const end = new LetterField($("field3"), $("area3"), { dust: 0 });
     let side = 0, closing = null, beat = 0;
     if (end.ok) {
       const flip = () => { if (!end.paused) { end.aim(closing[side % 2]); side++; } };
